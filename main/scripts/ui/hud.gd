@@ -1,19 +1,11 @@
 class_name HUD
 extends CanvasLayer
 
-@export var interactor: Interactor
-
-@onready var prompt_panel: PanelContainer = $PromptPanel
-@onready var prompt_label: Label = $PromptPanel/PromptLabel
+@onready var cash_label: Label = $CashPanel/MarginContainer/CashLabel
 
 func _ready() -> void:
-	prompt_panel.visible = false
-	if interactor:
-		interactor.focus_changed.connect(_on_focus_changed)
+	GameState.money_changed.connect(_on_money_changed)
+	_on_money_changed(GameState.money)
 
-func _on_focus_changed(interactable: Interactable)-> void:
-	if interactable:
-		prompt_label.text = "[E] %s" % interactable.prompt_text
-		prompt_panel.visible = true
-	else:
-		prompt_panel.visible = false
+func _on_money_changed(new_amount: int) -> void:
+	cash_label.text = "$%d" % new_amount
