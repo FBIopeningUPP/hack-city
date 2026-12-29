@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dxkcehr5l8utp"]
 
 [ext_resource type="Script" uid="uid://dat6nuhv2303o" path="res://scripts/camera/iso_camera.gd" id="1"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="2"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1"]
 
@@ -85,14 +86,17 @@ mesh = SubResource("BoxMesh_platform")
 [node name="CollisionShape3D" type="CollisionShape3D" parent="Props/RaisedPlatform" unique_id=395496623]
 shape = SubResource("BoxShape3D_platform")
 
-[node name="PlayerTarget" type="Marker3D" parent="." unique_id=90246082]
-
-[node name="IsoCamera" type="Node3D" parent="." unique_id=134289248]
+[node name="IsoCamera" type="Node3D" parent="." unique_id=134289248 node_paths=PackedStringArray("target")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 20, 20)
 script = ExtResource("1")
+target = NodePath("../Player")
 
 [node name="Camera3D" type="Camera3D" parent="IsoCamera" unique_id=1012439588]
 projection = 1
 size = 18.0
 near = 0.1
 far = 200.0
+
+[node name="Player" parent="." unique_id=119336176 node_paths=PackedStringArray("camera") instance=ExtResource("2")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, 0)
+camera = NodePath("../IsoCamera/Camera3D")
