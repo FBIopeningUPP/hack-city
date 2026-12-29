@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://deb1vhywplb2m"
+path="res://.godot/imported/scaffolding-floor.obj-b6f4cf63052dd0be7930feb581278efc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/scaffolding-floor.obj-b6f4cf63052dd0be7930feb581278efc.mesh"]
+
+source_file="res://assets/city/retro-urban-kit/Models/OBJ format/scaffolding-floor.obj"
+dest_files=["res://.godot/imported/scaffolding-floor.obj-b6f4cf63052dd0be7930feb581278efc.mesh", "res://.godot/imported/scaffolding-floor.obj-b6f4cf63052dd0be7930feb581278efc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

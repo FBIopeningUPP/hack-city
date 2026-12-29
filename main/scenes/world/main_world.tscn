@@ -4,8 +4,9 @@
 [ext_resource type="PackedScene" uid="uid://ccfayx58w8wdy" path="res://scenes/world/district_downtown.tscn" id="2"]
 [ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="3"]
 [ext_resource type="Script" uid="uid://dat6nuhv2303o" path="res://scripts/camera/iso_camera.gd" id="4"]
-[ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="5"]
-[ext_resource type="Script" path="res://scripts/world/world_streamer.gd" id="6"]
+[ext_resource type="PackedScene" uid="uid://uahpsweav1a3" path="res://scenes/ui/hud.tscn" id="5"]
+[ext_resource type="Script" uid="uid://de7m85d3guy4u" path="res://scripts/world/world_streamer.gd" id="6"]
+[ext_resource type="PackedScene" path="res://scenes/world/river_system.tscn" id="7"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1"]
 sky_top_color = Color(0.423529, 0.65098, 0.909804, 1)
@@ -48,7 +49,7 @@ directional_shadow_max_distance = 80.0
 [node name="Districts" type="Node3D" parent="." unique_id=620802604 node_paths=PackedStringArray("target")]
 script = ExtResource("6")
 target = NodePath("../IsoCamera")
-view_distance = 140.0
+view_distance = 320.0
 
 [node name="DistrictDowntown" parent="Districts" unique_id=1574720496 instance=ExtResource("2")]
 
@@ -56,10 +57,9 @@ view_distance = 140.0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
 camera = NodePath("../IsoCamera/Camera3D")
 
-[node name="IsoCamera" type="Node3D" parent="." unique_id=1977985685 node_paths=PackedStringArray("target") groups=["iso_camera"]]
+[node name="IsoCamera" type="Node3D" parent="." unique_id=1977985685 groups=["iso_camera"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 20, 20)
 script = ExtResource("4")
-target = NodePath("../Player")
 
 [node name="Camera3D" type="Camera3D" parent="IsoCamera" unique_id=1617342375]
 projection = 1
@@ -67,4 +67,7 @@ size = 18.0
 near = 0.1
 far = 200.0
 
-[node name="HUD" parent="." instance=ExtResource("5")]
+[node name="HUD" parent="." unique_id=987576514 instance=ExtResource("5")]
+
+[node name="RiverSystem" parent="." unique_id=2131013649 instance=ExtResource("7")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 38)

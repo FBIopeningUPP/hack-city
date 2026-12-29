@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b1cfgfa857aio"
+path="res://.godot/imported/wall-b-detail-painted.obj-3d999e4335d2472b1f69a9fa15ef0bda.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-b-detail-painted.obj-3d999e4335d2472b1f69a9fa15ef0bda.mesh"]
+
+source_file="res://assets/city/retro-urban-kit/Models/OBJ format/wall-b-detail-painted.obj"
+dest_files=["res://.godot/imported/wall-b-detail-painted.obj-3d999e4335d2472b1f69a9fa15ef0bda.mesh", "res://.godot/imported/wall-b-detail-painted.obj-3d999e4335d2472b1f69a9fa15ef0bda.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

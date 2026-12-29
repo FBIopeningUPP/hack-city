@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dl5ql3tkq7wrb"
+path="res://.godot/imported/road-dirt-corner.obj-229e41ad0f71e267d7e90ef72c9c6cdc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/road-dirt-corner.obj-229e41ad0f71e267d7e90ef72c9c6cdc.mesh"]
+
+source_file="res://assets/city/retro-urban-kit/Models/OBJ format/road-dirt-corner.obj"
+dest_files=["res://.godot/imported/road-dirt-corner.obj-229e41ad0f71e267d7e90ef72c9c6cdc.mesh", "res://.godot/imported/road-dirt-corner.obj-229e41ad0f71e267d7e90ef72c9c6cdc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dv51o0654v63x"
+path="res://.godot/imported/wall-a-roof-slant.obj-ceabea1c609273ba32a3be5ffc9323ab.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wall-a-roof-slant.obj-ceabea1c609273ba32a3be5ffc9323ab.mesh"]
+
+source_file="res://assets/city/retro-urban-kit/Models/OBJ format/wall-a-roof-slant.obj"
+dest_files=["res://.godot/imported/wall-a-roof-slant.obj-ceabea1c609273ba32a3be5ffc9323ab.mesh", "res://.godot/imported/wall-a-roof-slant.obj-ceabea1c609273ba32a3be5ffc9323ab.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

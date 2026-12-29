@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cx1uv5j7qlth3"
+path="res://.godot/imported/detail-barrier-strong-damaged.obj-93371aafa806ec0fdd5d96fe8fc321cb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/detail-barrier-strong-damaged.obj-93371aafa806ec0fdd5d96fe8fc321cb.mesh"]
+
+source_file="res://assets/city/retro-urban-kit/Models/OBJ format/detail-barrier-strong-damaged.obj"
+dest_files=["res://.godot/imported/detail-barrier-strong-damaged.obj-93371aafa806ec0fdd5d96fe8fc321cb.mesh", "res://.godot/imported/detail-barrier-strong-damaged.obj-93371aafa806ec0fdd5d96fe8fc321cb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://d2s6nfo71ebn"
+path="res://.godot/imported/tree-small.obj-ea4758129672a6f204cc535962aab8ef.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tree-small.obj-ea4758129672a6f204cc535962aab8ef.mesh"]
+
+source_file="res://assets/city/retro-urban-kit/Models/OBJ format/tree-small.obj"
+dest_files=["res://.godot/imported/tree-small.obj-ea4758129672a6f204cc535962aab8ef.mesh", "res://.godot/imported/tree-small.obj-ea4758129672a6f204cc535962aab8ef.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

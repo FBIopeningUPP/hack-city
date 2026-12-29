@@ -1,0 +1,74 @@
+[gd_scene format=3]
+
+[ext_resource type="Shader" path="res://shaders/water_stylized.gdshader" id="1"]
+[ext_resource type="Script" path="res://scripts/world/river_builder.gd" id="2"]
+[ext_resource type="Script" path="res://scripts/world/boat_agent.gd" id="3"]
+[ext_resource type="PackedScene" path="res://assets/vehicles/watercraft-kit/Models/FBX format/boat-sail-a.fbx" id="4"]
+[ext_resource type="PackedScene" path="res://assets/vehicles/watercraft-kit/Models/FBX format/boat-fishing-small.fbx" id="5"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_water"]
+shader = ExtResource("1")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_riverbed"]
+albedo_color = Color(0.06, 0.2, 0.24, 1)
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bank"]
+vertex_color_use_as_albedo = true
+roughness = 1.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_grass"]
+albedo_color = Color(0.36, 0.4, 0.33, 1)
+roughness = 1.0
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_shore"]
+material = SubResource("StandardMaterial3D_grass")
+size = Vector2(600, 90)
+
+[sub_resource type="Curve3D" id="Curve3D_river_route"]
+_data = {
+"points": PackedVector3Array(-280, 0.05, 0.4731, -284.6377, 0.05, -0.0458, -275.3623, 0.05, 0.9919, -266, 0.05, 2.0394, -270.6293, 0.05, 1.4501, -261.3707, 0.05, 2.6287, -252, 0.05, 4.0372, -256.6259, 0.05, 3.4218, -247.3741, 0.05, 4.6525, -238, 0.05, 5.7642, -242.6488, 0.05, 5.356, -233.3512, 0.05, 6.1724, -224, 0.05, 6.4959, -228.6666, 0.05, 6.474, -219.3334, 0.05, 6.5177, -210, 0.05, 5.8953, -214.6512, 0.05, 6.2754, -205.3488, 0.05, 5.5152, -196, 0.05, 4.2077, -200.6249, 0.05, 4.8309, -191.3751, 0.05, 3.5844, -182, 0.05, 2.1222, -186.6238, 0.05, 2.7535, -177.3762, 0.05, 1.4909, -168, 0.05, 0.3847, -172.6446, 0.05, 0.8378, -163.3554, 0.05, -0.0684, -154, 0.05, -0.6092, -158.661, 0.05, -0.3793, -149.339, 0.05, -0.8391, -140, 0.05, -0.9964, -144.6652, 0.05, -0.8812, -135.3348, 0.05, -1.1115, -126, 0.05, -1.3005, -130.6634, 0.05, -1.1249, -121.3366, 0.05, -1.4761, -112, 0.05, -2.0509, -116.6536, 0.05, -1.7017, -107.3464, 0.05, -2.4002, -98, 0.05, -3.4019, -102.6412, 0.05, -2.9152, -93.3588, 0.05, -3.8887, -84, 0.05, -4.9873, -88.6451, 0.05, -4.5392, -79.3549, 0.05, -5.4354, -70, 0.05, -6.1031, -74.6629, 0.05, -5.916, -65.3371, 0.05, -6.2902, -56, 0.05, -6.1107, -60.6618, 0.05, -6.3244, -51.3382, 0.05, -5.897, -42, 0.05, -4.8195, -46.6308, 0.05, -5.3972, -37.3692, 0.05, -4.2418, -28, 0.05, -2.6178, -32.6063, 0.05, -3.3659, -23.3937, 0.05, -1.8697, -14, 0.05, -0.2721, -18.6173, 0.05, -0.949, -9.3827, 0.05, 0.4049, 0, 0.05, 1.4875, -4.6464, 0.05, 1.0526, 4.6464, 0.05, 1.9224, 14, 0.05, 2.349, 9.3366, 0.05, 2.1733, 18.6634, 0.05, 2.5248, 28, 0.05, 2.5428, 23.3336, 0.05, 2.4947, 32.6664, 0.05, 2.5909, 42, 0.05, 2.6378, 37.3344, 0.05, 2.5384, 46.6656, 0.05, 2.7373, 56, 0.05, 3.1395, 51.34, 0.05, 2.8901, 60.66, 0.05, 3.3889, 70, 0.05, 4.1361, 65.3461, 0.05, 3.7916, 74.6539, 0.05, 4.4806, 84, 0.05, 5.212, 79.3404, 0.05, 4.9547, 88.6596, 0.05, 5.4694, 98, 0.05, 5.6827, 93.3335, 0.05, 5.7162, 102.6665, 0.05, 5.6492, 112, 0.05, 5.0108, 107.3523, 0.05, 5.4308, 116.6477, 0.05, 4.5908, 126, 0.05, 3.1525, 121.3896, 0.05, 3.8751, 130.6104, 0.05, 2.43, 140, 0.05, 0.6225, 135.4037, 0.05, 1.4297, 144.5963, 0.05, -0.1848, 154, 0.05, -1.7649, 149.379, 0.05, -1.1133, 158.621, 0.05, -2.4165, 168, 0.05, -3.3257, 163.3463, 0.05, -2.9784, 172.6537, 0.05, -3.673, 182, 0.05, -3.8546, 177.3337, 0.05, -3.7947, 186.6663, 0.05, -3.9146, 196, 0.05, -3.6855, 191.3339, 0.05, -3.7556, 200.6661, 0.05, -3.6154, 210, 0.05, -3.4339, 205.3334, 0.05, -3.4513, 214.6666, 0.05, -3.4165, 224, 0.05, -3.5812, 219.3349, 0.05, -3.4609, 228.6651, 0.05, -3.7015, 238, 0.05, -4.1559, 233.3371, 0.05, -3.9685, 242.6629, 0.05, -4.3432, 252, 0.05, -4.7062, 247.3339, 0.05, -4.6352, 256.6661, 0.05, -4.7772, 266, 0.05, -4.5819, 261.3388, 0.05, -4.807, 270.6612, 0.05, -4.3568, 280, 0.05, -3.3541, 275.3512, 0.05, -3.7618, 284.6488, 0.05, -2.9463),
+"tilts": PackedFloat32Array(0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0)
+}
+point_count = 41
+
+[node name="RiverSystem" type="Node3D"]
+script = ExtResource("2")
+
+[node name="WaterSurface" type="MeshInstance3D" parent="."]
+material_override = SubResource("ShaderMaterial_water")
+
+[node name="BankLeft" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_bank")
+
+[node name="BankRight" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_bank")
+
+[node name="Riverbed" type="MeshInstance3D" parent="."]
+material_override = SubResource("StandardMaterial3D_riverbed")
+
+[node name="ShoreGround" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.03, 0)
+mesh = SubResource("PlaneMesh_shore")
+
+[node name="BoatPaths" type="Node3D" parent="."]
+
+[node name="RiverRouteEast" type="Path3D" parent="BoatPaths"]
+curve = SubResource("Curve3D_river_route")
+
+[node name="Boat1" type="PathFollow3D" parent="BoatPaths/RiverRouteEast"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("3")
+start_progress_ratio = 0.05
+
+[node name="Model" parent="BoatPaths/RiverRouteEast/Boat1" instance=ExtResource("4")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.05, 0)
+
+[node name="Boat2" type="PathFollow3D" parent="BoatPaths/RiverRouteEast"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0)
+script = ExtResource("3")
+speed = 7.5
+start_progress_ratio = 0.45
+
+[node name="Model" parent="BoatPaths/RiverRouteEast/Boat2" instance=ExtResource("5")]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0.05, 0)
