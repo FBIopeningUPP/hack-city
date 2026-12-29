@@ -20,6 +20,7 @@
 [ext_resource type="PackedScene" path="res://scenes/vehicles/car.tscn" id="21"]
 [ext_resource type="PackedScene" path="res://scenes/npcs/npc.tscn" id="22"]
 [ext_resource type="PackedScene" uid="uid://cisvxppyow0ji" path="res://scenes/world/shop_stall.tscn" id="23"]
+[ext_resource type="PackedScene" path="res://scenes/world/cab_job.tscn" id="24"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ground"]
 albedo_color = Color(0.28, 0.3, 0.32, 1)
@@ -409,3 +410,18 @@ shop_name = "Burger Shop"
 owned = false
 purchase_price = 100
 sell_price = 25
+
+[node name="CabJob" parent="." instance=ExtResource("24")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, -1)
+
+[node name="Dropoff1" parent="CabJob/DropoffPoints" index="0"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4, 0, 13)
+
+[node name="Dropoff2" parent="CabJob/DropoffPoints" index="1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -16, 0, 13)
+
+[node name="Dropoff3" parent="CabJob/DropoffPoints" index="2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -6, 0, -11)
+
+[node name="Dropoff4" parent="CabJob/DropoffPoints" index="3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6, 0, 1)

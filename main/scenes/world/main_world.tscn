@@ -5,6 +5,7 @@
 [ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="3"]
 [ext_resource type="Script" uid="uid://dat6nuhv2303o" path="res://scripts/camera/iso_camera.gd" id="4"]
 [ext_resource type="PackedScene" path="res://scenes/ui/hud.tscn" id="5"]
+[ext_resource type="Script" path="res://scripts/world/world_streamer.gd" id="6"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1"]
 sky_top_color = Color(0.423529, 0.65098, 0.909804, 1)
@@ -44,7 +45,10 @@ shadow_enabled = true
 shadow_blur = 1.5
 directional_shadow_max_distance = 80.0
 
-[node name="Districts" type="Node3D" parent="." unique_id=620802604]
+[node name="Districts" type="Node3D" parent="." unique_id=620802604 node_paths=PackedStringArray("target")]
+script = ExtResource("6")
+target = NodePath("../IsoCamera")
+view_distance = 140.0
 
 [node name="DistrictDowntown" parent="Districts" unique_id=1574720496 instance=ExtResource("2")]
 
