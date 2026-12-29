@@ -1,0 +1,140 @@
+[gd_scene format=3 uid="uid://dd140xg1bii17"]
+
+[ext_resource type="Script" uid="uid://6cycqgd1ry0p" path="res://scripts/world/race_track.gd" id="1"]
+[ext_resource type="Script" uid="uid://bx4gof56nhkwq" path="res://scripts/ui/world_label.gd" id="2"]
+[ext_resource type="PackedScene" uid="uid://ipnuugn4jtge" path="res://assets/vehicles/racing-kit/Models/FBX format/grandStand.fbx" id="3"]
+[ext_resource type="PackedScene" uid="uid://1m6n8kd28kdr" path="res://assets/vehicles/racing-kit/Models/FBX format/grandStandCovered.fbx" id="4"]
+[ext_resource type="PackedScene" uid="uid://dqbhf8spt07ol" path="res://assets/vehicles/racing-kit/Models/FBX format/barrierWall.fbx" id="5"]
+[ext_resource type="PackedScene" uid="uid://cdq6hovx8va0n" path="res://assets/vehicles/racing-kit/Models/FBX format/barrierRed.fbx" id="6"]
+[ext_resource type="PackedScene" uid="uid://cl5jo4s30fbnd" path="res://assets/vehicles/racing-kit/Models/FBX format/flagCheckers.fbx" id="7"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_gate"]
+size = Vector3(10, 3, 4)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_start"]
+albedo_color = Color(1, 0.94, 0.55, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_start"]
+material = SubResource("StandardMaterial3D_start")
+size = Vector3(10, 0.08, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cp1"]
+albedo_color = Color(0.92, 0.32, 0.26, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cp1"]
+material = SubResource("StandardMaterial3D_cp1")
+size = Vector3(10, 0.08, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cp2"]
+albedo_color = Color(0.95, 0.68, 0.22, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cp2"]
+material = SubResource("StandardMaterial3D_cp2")
+size = Vector3(10, 0.08, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cp3"]
+albedo_color = Color(0.28, 0.74, 0.86, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cp3"]
+material = SubResource("StandardMaterial3D_cp3")
+size = Vector3(10, 0.08, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cp4"]
+albedo_color = Color(0.55, 0.4, 0.86, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_cp4"]
+material = SubResource("StandardMaterial3D_cp4")
+size = Vector3(10, 0.08, 2)
+
+[node name="RaceTrack" type="Node3D" unique_id=1769786208]
+script = ExtResource("1")
+
+[node name="StartArea" type="Area3D" parent="." unique_id=290676134]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StartArea" unique_id=1100739435]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("BoxShape3D_gate")
+
+[node name="Marker" type="MeshInstance3D" parent="StartArea" unique_id=1416936127]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+mesh = SubResource("BoxMesh_start")
+
+[node name="Checkpoints" type="Node3D" parent="." unique_id=2042626526]
+
+[node name="CP1" type="Area3D" parent="Checkpoints" unique_id=1027965735]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55, 0, 35)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Checkpoints/CP1" unique_id=783148799]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("BoxShape3D_gate")
+
+[node name="Marker" type="MeshInstance3D" parent="Checkpoints/CP1" unique_id=390046423]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+mesh = SubResource("BoxMesh_cp1")
+
+[node name="CP2" type="Area3D" parent="Checkpoints" unique_id=185342260]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 60, 0, -45)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Checkpoints/CP2" unique_id=1633504792]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("BoxShape3D_gate")
+
+[node name="Marker" type="MeshInstance3D" parent="Checkpoints/CP2" unique_id=1698936586]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+mesh = SubResource("BoxMesh_cp2")
+
+[node name="CP3" type="Area3D" parent="Checkpoints" unique_id=557782388]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0, -60)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Checkpoints/CP3" unique_id=727184040]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("BoxShape3D_gate")
+
+[node name="Marker" type="MeshInstance3D" parent="Checkpoints/CP3" unique_id=142895952]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+mesh = SubResource("BoxMesh_cp3")
+
+[node name="CP4" type="Area3D" parent="Checkpoints" unique_id=2059001726]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -60, 0, 20)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Checkpoints/CP4" unique_id=1087454905]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5, 0)
+shape = SubResource("BoxShape3D_gate")
+
+[node name="Marker" type="MeshInstance3D" parent="Checkpoints/CP4" unique_id=1192965288]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.04, 0)
+mesh = SubResource("BoxMesh_cp4")
+
+[node name="StatusLabel" type="Label3D" parent="." unique_id=1861238254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3, 0)
+pixel_size = 0.001
+billboard = 1
+no_depth_test = true
+fixed_size = true
+text = "Race"
+outline_size = 8
+script = ExtResource("2")
+screen_height_px = 26.0
+
+[node name="Decor" type="Node3D" parent="." unique_id=334897103]
+
+[node name="GrandStandNorth" parent="Decor" unique_id=484078799 instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 25, 0, -72)
+
+[node name="GrandStandEast" parent="Decor" unique_id=637404524 instance=ExtResource("4")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 74, 0, -5)
+
+[node name="BarrierWallSW1" parent="Decor" unique_id=10869058 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -40, 0, 56)
+
+[node name="BarrierWallSE1" parent="Decor" unique_id=2054355176 instance=ExtResource("5")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 38, 0, 58)
+
+[node name="BarrierRed1" parent="Decor" unique_id=71627116 instance=ExtResource("6")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 45, 0, 34)
+
+[node name="BarrierRed2" parent="Decor" unique_id=1408745410 instance=ExtResource("6")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 67, 0, -53)
+
+[node name="CheckeredFlag" parent="Decor" unique_id=1956445737 instance=ExtResource("7")]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 6, 0, 2)
