@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://qtcoyb7xx4ek"]
+
+[ext_resource type="Script" uid="uid://bfd647qpqeap3" path="res://scripts/world/main_world.gd" id="1"]
+[ext_resource type="PackedScene" uid="uid://ccfayx58w8wdy" path="res://scenes/world/district_downtown.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="3"]
+[ext_resource type="Script" uid="uid://dat6nuhv2303o" path="res://scripts/camera/iso_camera.gd" id="4"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1"]
+sky_top_color = Color(0.423529, 0.65098, 0.909804, 1)
+sky_horizon_color = Color(0.862745, 0.913725, 0.960784, 1)
+ground_horizon_color = Color(0.784314, 0.819608, 0.8, 1)
+
+[sub_resource type="Sky" id="Sky_1"]
+sky_material = SubResource("ProceduralSkyMaterial_1")
+
+[sub_resource type="Environment" id="Environment_1"]
+background_mode = 2
+sky = SubResource("Sky_1")
+ambient_light_source = 3
+ambient_light_energy = 0.65
+tonemap_mode = 2
+ssao_enabled = true
+ssao_radius = 1.2
+ssao_intensity = 1.4
+glow_enabled = true
+glow_intensity = 0.25
+glow_bloom = 0.08
+
+[node name="MainWorld" type="Node3D" unique_id=433680674 node_paths=PackedStringArray("starting_district", "player", "iso_camera")]
+script = ExtResource("1")
+starting_district = NodePath("Districts/DistrictDowntown")
+player = NodePath("Player")
+iso_camera = NodePath("IsoCamera")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=1433623953]
+environment = SubResource("Environment_1")
+
+[node name="Sun" type="DirectionalLight3D" parent="." unique_id=609612396]
+transform = Transform3D(0.4694716, -0.59080726, 0.6561579, 0, 0.7431448, 0.6691306, -0.88294756, -0.31413782, 0.3488854, 0, 0, 0)
+light_color = Color(1, 0.95686275, 0.87058824, 1)
+light_energy = 1.35
+shadow_enabled = true
+shadow_blur = 1.5
+directional_shadow_max_distance = 80.0
+
+[node name="Districts" type="Node3D" parent="." unique_id=620802604]
+
+[node name="DistrictDowntown" parent="Districts" unique_id=1574720496 instance=ExtResource("2")]
+
+[node name="Player" parent="." unique_id=1742036201 node_paths=PackedStringArray("camera") instance=ExtResource("3")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+camera = NodePath("../IsoCamera/Camera3D")
+
+[node name="IsoCamera" type="Node3D" parent="." unique_id=1977985685 node_paths=PackedStringArray("target")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 20, 20)
+script = ExtResource("4")
+target = NodePath("../Player")
+
+[node name="Camera3D" type="Camera3D" parent="IsoCamera" unique_id=1617342375]
+projection = 1
+size = 18.0
+near = 0.1
+far = 200.0

@@ -1,0 +1,291 @@
+[gd_scene format=3 uid="uid://ccfayx58w8wdy"]
+
+[ext_resource type="PackedScene" uid="uid://dunp44tmkh10t" path="res://assets/city/city-kit-roads/Models/FBX format/road-straight.fbx" id="1"]
+[ext_resource type="PackedScene" uid="uid://w22hsecacc07" path="res://assets/city/city-kit-roads/Models/FBX format/road-crossroad.fbx" id="2"]
+[ext_resource type="PackedScene" uid="uid://bkb8vswj5fsh1" path="res://assets/city/city-kit-commercial/Models/FBX format/building-a.fbx" id="4"]
+[ext_resource type="PackedScene" uid="uid://csau53tl285bc" path="res://assets/city/city-kit-suburban/Models/FBX format/building-type-a.fbx" id="5"]
+[ext_resource type="PackedScene" uid="uid://6bqq2m0ekvji" path="res://assets/city/city-kit-roads/Models/FBX format/light-curved.fbx" id="6"]
+[ext_resource type="PackedScene" uid="uid://bi6yjxifecn3w" path="res://assets/city/nature-kit/Models/FBX format/tree_default.fbx" id="7"]
+[ext_resource type="PackedScene" uid="uid://dbpwg70hdk0dm" path="res://assets/city/city-kit-commercial/Models/FBX format/building-b.fbx" id="8"]
+[ext_resource type="PackedScene" uid="uid://cwfnril8uwy1w" path="res://assets/city/city-kit-commercial/Models/FBX format/building-c.fbx" id="9"]
+[ext_resource type="PackedScene" uid="uid://ca2wdpb86ckq5" path="res://assets/city/city-kit-commercial/Models/FBX format/building-d.fbx" id="10"]
+[ext_resource type="PackedScene" uid="uid://cka74t75qh82" path="res://assets/city/city-kit-commercial/Models/FBX format/building-e.fbx" id="11"]
+[ext_resource type="PackedScene" uid="uid://bcbmw7sw8id5t" path="res://assets/city/city-kit-commercial/Models/FBX format/building-f.fbx" id="12"]
+[ext_resource type="PackedScene" uid="uid://erho6phpdw7x" path="res://assets/city/city-kit-commercial/Models/FBX format/building-g.fbx" id="13"]
+[ext_resource type="PackedScene" uid="uid://dql4ayl1hc4x5" path="res://assets/city/city-kit-commercial/Models/FBX format/building-skyscraper-a.fbx" id="14"]
+[ext_resource type="PackedScene" uid="uid://b334cclqbdkxg" path="res://assets/city/city-kit-commercial/Models/FBX format/building-skyscraper-b.fbx" id="15"]
+[ext_resource type="PackedScene" uid="uid://bxct3hpiy1ab0" path="res://assets/city/city-kit-commercial/Models/FBX format/detail-parasol-a.fbx" id="16"]
+[ext_resource type="PackedScene" uid="uid://c71tin15ufd6i" path="res://assets/city/city-kit-roads/Models/FBX format/road-crossing.fbx" id="17"]
+[ext_resource type="PackedScene" uid="uid://br5kj1wefnly3" path="res://assets/city/city-kit-roads/Models/FBX format/light-square-double.fbx" id="18"]
+[ext_resource type="Script" uid="uid://dat6nuhv2303o" path="res://scripts/camera/iso_camera.gd" id="19"]
+[ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="20"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ground"]
+albedo_color = Color(0.28, 0.3, 0.32, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_ground"]
+material = SubResource("StandardMaterial3D_ground")
+size = Vector3(60, 1, 60)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_park"]
+albedo_color = Color(0.32, 0.48, 0.28, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_park"]
+material = SubResource("StandardMaterial3D_park")
+size = Vector3(14, 0.08, 14)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_ground"]
+size = Vector3(60, 1, 60)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_building_a"]
+size = Vector3(5.3, 7.76, 5.64)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_skyscraper"]
+size = Vector3(6.2, 16, 6.2)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_building_mid"]
+size = Vector3(5.6, 8, 5.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_building_b"]
+size = Vector3(5.82, 7.76, 5.64)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_building_c"]
+size = Vector3(6.5, 4.17, 5.14)
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1"]
+
+[sub_resource type="Sky" id="Sky_1"]
+sky_material = SubResource("ProceduralSkyMaterial_1")
+
+[sub_resource type="Environment" id="Environment_1"]
+background_mode = 2
+sky = SubResource("Sky_1")
+tonemap_mode = 2
+ssao_enabled = true
+
+[node name="DistrictDowntown" type="Node3D" unique_id=1416142076]
+
+[node name="Ground" type="StaticBody3D" parent="." unique_id=572620903]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="Ground" unique_id=54728906]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+mesh = SubResource("BoxMesh_ground")
+
+[node name="ParkLawn" type="MeshInstance3D" parent="Ground" unique_id=1779856979]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -10, 0.01, 10)
+mesh = SubResource("BoxMesh_park")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Ground" unique_id=1658756696]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("BoxShape3D_ground")
+
+[node name="Roads" type="Node3D" parent="." unique_id=188514865]
+
+[node name="RoadCrossroad" parent="Roads" unique_id=1080467652 instance=ExtResource("2")]
+transform = Transform3D(0, 0, 4, 0, 4, 0, -4, 0, 0, 0, 0, 0)
+
+[node name="RoadCrossingNorth" parent="Roads" unique_id=366614143 instance=ExtResource("17")]
+transform = Transform3D(0, 0, 4, 0, 4, 0, -4, 0, 0, 0, 0, -4)
+
+[node name="RoadStraightNorth2" parent="Roads" unique_id=515007620 instance=ExtResource("1")]
+transform = Transform3D(0, 0, 4, 0, 4, 0, -4, 0, 0, 0, 0, -8)
+
+[node name="RoadStraightNorth3" parent="Roads" unique_id=103909430 instance=ExtResource("1")]
+transform = Transform3D(0, 0, 4, 0, 4, 0, -4, 0, 0, 0, 0, -12)
+
+[node name="RoadStraightNorth4" parent="Roads" unique_id=853870925 instance=ExtResource("1")]
+transform = Transform3D(0, 0, 4, 0, 4, 0, -4, 0, 0, 0, 0, -16)
+
+[node name="RoadCrossingSouth" parent="Roads" unique_id=476245464 instance=ExtResource("17")]
+transform = Transform3D(0, 0, 4, 0, 4, 0, -4, 0, 0, 0, 0, 4)
+
+[node name="RoadStraightSouth2" parent="Roads" unique_id=872955946 instance=ExtResource("1")]
+transform = Transform3D(0, 0, 4, 0, 4, 0, -4, 0, 0, 0, 0, 8)
+
+[node name="RoadStraightSouth3" parent="Roads" unique_id=262137812 instance=ExtResource("1")]
+transform = Transform3D(0, 0, 4, 0, 4, 0, -4, 0, 0, 0, 0, 12)
+
+[node name="RoadStraightSouth4" parent="Roads" unique_id=1256382761 instance=ExtResource("1")]
+transform = Transform3D(0, 0, 4, 0, 4, 0, -4, 0, 0, 0, 0, 16)
+
+[node name="RoadCrossingWest" parent="Roads" unique_id=635988633 instance=ExtResource("17")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -4, 0, 0)
+
+[node name="RoadStraightWest2" parent="Roads" unique_id=806995769 instance=ExtResource("1")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -8, 0, 0)
+
+[node name="RoadStraightWest3" parent="Roads" unique_id=2002010412 instance=ExtResource("1")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -12, 0, 0)
+
+[node name="RoadStraightWest4" parent="Roads" unique_id=1701507745 instance=ExtResource("1")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -16, 0, 0)
+
+[node name="RoadCrossingEast" parent="Roads" unique_id=1498852241 instance=ExtResource("17")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 4, 0, 0)
+
+[node name="RoadStraightEast2" parent="Roads" unique_id=1411489536 instance=ExtResource("1")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 8, 0, 0)
+
+[node name="RoadStraightEast3" parent="Roads" unique_id=922871722 instance=ExtResource("1")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 12, 0, 0)
+
+[node name="RoadStraightEast4" parent="Roads" unique_id=1662177102 instance=ExtResource("1")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 16, 0, 0)
+
+[node name="Buildings" type="Node3D" parent="." unique_id=191649827]
+
+[node name="BuildingA" type="StaticBody3D" parent="Buildings" unique_id=31572793 groups=["occluder"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -7.5, 0, -7.5)
+
+[node name="Model" parent="Buildings/BuildingA" unique_id=567672259 instance=ExtResource("4")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/BuildingA" unique_id=388625714]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.88, 0)
+shape = SubResource("BoxShape3D_building_a")
+
+[node name="SkyscraperNW" type="StaticBody3D" parent="Buildings" unique_id=1219052126 groups=["occluder"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.5, 0, -14.5)
+
+[node name="Model" parent="Buildings/SkyscraperNW" unique_id=909550904 instance=ExtResource("14")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/SkyscraperNW" unique_id=136337315]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 0)
+shape = SubResource("BoxShape3D_skyscraper")
+
+[node name="BuildingNW2" type="StaticBody3D" parent="Buildings" unique_id=1282608418 groups=["occluder"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.5, 0, -7.5)
+
+[node name="Model" parent="Buildings/BuildingNW2" unique_id=1340116167 instance=ExtResource("9")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/BuildingNW2" unique_id=1829590079]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+shape = SubResource("BoxShape3D_building_mid")
+
+[node name="BuildingB" type="StaticBody3D" parent="Buildings" unique_id=513869273 groups=["occluder"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, -7.5)
+
+[node name="Model" parent="Buildings/BuildingB" unique_id=1443907089 instance=ExtResource("8")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/BuildingB" unique_id=920976981]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 3.88, 0)
+shape = SubResource("BoxShape3D_building_b")
+
+[node name="SkyscraperNE" type="StaticBody3D" parent="Buildings" unique_id=1771166051 groups=["occluder"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 14.5, 0, -14.5)
+
+[node name="Model" parent="Buildings/SkyscraperNE" unique_id=2065996589 instance=ExtResource("15")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/SkyscraperNE" unique_id=1914821734]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 8, 0)
+shape = SubResource("BoxShape3D_skyscraper")
+
+[node name="BuildingNE2" type="StaticBody3D" parent="Buildings" unique_id=367200388 groups=["occluder"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 7.5, 0, -14.5)
+
+[node name="Model" parent="Buildings/BuildingNE2" unique_id=599017640 instance=ExtResource("10")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/BuildingNE2" unique_id=1810144023]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+shape = SubResource("BoxShape3D_building_mid")
+
+[node name="BuildingC" type="StaticBody3D" parent="Buildings" unique_id=1561682371 groups=["occluder"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 8)
+
+[node name="Model" parent="Buildings/BuildingC" unique_id=543327900 instance=ExtResource("5")]
+transform = Transform3D(5, 0, 0, 0, 5, 0, 0, 0, 5, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/BuildingC" unique_id=860914266]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.085, 0)
+shape = SubResource("BoxShape3D_building_c")
+
+[node name="BuildingSE2" type="StaticBody3D" parent="Buildings" unique_id=2073238119 groups=["occluder"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 15, 0, 8)
+
+[node name="Model" parent="Buildings/BuildingSE2" unique_id=177085901 instance=ExtResource("11")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/BuildingSE2" unique_id=580720068]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+shape = SubResource("BoxShape3D_building_mid")
+
+[node name="BuildingSE3" type="StaticBody3D" parent="Buildings" unique_id=379793233 groups=["occluder"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 8, 0, 15)
+
+[node name="Model" parent="Buildings/BuildingSE3" unique_id=700712643 instance=ExtResource("12")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/BuildingSE3" unique_id=344097277]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+shape = SubResource("BoxShape3D_building_mid")
+
+[node name="CafeSW" type="StaticBody3D" parent="Buildings" unique_id=1068547530 groups=["occluder"]]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -14.5, 0, 14.5)
+
+[node name="Model" parent="Buildings/CafeSW" unique_id=1832122325 instance=ExtResource("13")]
+transform = Transform3D(6, 0, 0, 0, 6, 0, 0, 0, 6, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Buildings/CafeSW" unique_id=910568459]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 4, 0)
+shape = SubResource("BoxShape3D_building_mid")
+
+[node name="Props" type="Node3D" parent="." unique_id=1311862681]
+
+[node name="StreetLampNW" parent="Props" unique_id=1126711162 instance=ExtResource("6")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -2.6, 0, -2.6)
+
+[node name="StreetLampSE" parent="Props" unique_id=1119432301 instance=ExtResource("6")]
+transform = Transform3D(-4, 0, 0, 0, 4, 0, 0, 0, -4, 2.6, 0, 2.6)
+
+[node name="StreetLampNE" parent="Props" unique_id=1597746714 instance=ExtResource("6")]
+transform = Transform3D(0, 0, -4, 0, 4, 0, 4, 0, 0, 2.6, 0, -2.6)
+
+[node name="StreetLampSW" parent="Props" unique_id=1234078905 instance=ExtResource("6")]
+transform = Transform3D(0, 0, 4, 0, 4, 0, -4, 0, 0, -2.6, 0, 2.6)
+
+[node name="DoubleLampNorth" parent="Props" unique_id=1222879875 instance=ExtResource("18")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -2.6, 0, -10)
+
+[node name="DoubleLampSouth" parent="Props" unique_id=1720041753 instance=ExtResource("18")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, 2.6, 0, 10)
+
+[node name="DoubleLampWest" parent="Props" unique_id=532083104 instance=ExtResource("18")]
+transform = Transform3D(0, 0, 4, 0, 4, 0, -4, 0, 0, -10, 0, -2.6)
+
+[node name="DoubleLampEast" parent="Props" unique_id=242262516 instance=ExtResource("18")]
+transform = Transform3D(0, 0, 4, 0, 4, 0, -4, 0, 0, 10, 0, 2.6)
+
+[node name="Tree1" parent="Props" unique_id=128074300 instance=ExtResource("7")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 5.2, 0, 4.4)
+
+[node name="Tree2" parent="Props" unique_id=446525039 instance=ExtResource("7")]
+transform = Transform3D(3.2, 0, 0, 0, 3.2, 0, 0, 0, 3.2, -5.5, 0, 5.2)
+
+[node name="TreePark1" parent="Props" unique_id=1978638050 instance=ExtResource("7")]
+transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, -8.2, 0, 8.2)
+
+[node name="TreePark2" parent="Props" unique_id=368960215 instance=ExtResource("7")]
+transform = Transform3D(2.8, 0, 0, 0, 2.8, 0, 0, 0, 2.8, -11.5, 0, 6.2)
+
+[node name="TreePark3" parent="Props" unique_id=1282263840 instance=ExtResource("7")]
+transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -5.8, 0, 12.2)
+
+[node name="TreeNE" parent="Props" unique_id=1600909764 instance=ExtResource("7")]
+transform = Transform3D(2.8, 0, 0, 0, 2.8, 0, 0, 0, 2.8, 4.8, 0, -4.6)
+
+[node name="TreeNW" parent="Props" unique_id=2064630608 instance=ExtResource("7")]
+transform = Transform3D(2.8, 0, 0, 0, 2.8, 0, 0, 0, 2.8, -4.8, 0, -4.6)
+
+[node name="Parasol1" parent="Props" unique_id=805752896 instance=ExtResource("16")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -10.8, 0, 11.2)
+
+[node name="Parasol2" parent="Props" unique_id=997372357 instance=ExtResource("16")]
+transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -8.6, 0, 12)
+
+[node name="SpawnPoint" type="Marker3D" parent="." unique_id=981519915]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)

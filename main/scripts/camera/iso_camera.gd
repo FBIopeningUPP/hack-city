@@ -17,6 +17,11 @@ extends Node3D
 
 @onready var cam: Camera3D = $Camera3D
 
+@export_group("Occlusion")
+@export var enable_occlusion: bool = true
+@export var faded_transparency: float = 0.65
+
+var _hidden_meshes: Array[GeometryInstance3D] = []
 
 func _ready() -> void:
 	rotation_degrees = Vector3(-35.264, 45.0, 0.0)
@@ -41,7 +46,9 @@ func _physics_process(delta: float) -> void:
 	var desired := _get_desired_position()
 	var weight := 1.0 - exp(-follow_speed * delta)
 	global_position = global_position.lerp(desired, weight)
-
+	
+	if enable_occlusion:
+		_update_occlusion()
 
 func _get_desired_position() -> Vector3:
 	var focus := target.global_position
@@ -51,3 +58,29 @@ func _get_desired_position() -> Vector3:
 		focus.z = clampf(focus.z, bounds_min.y, bounds_max.y)
 
 	return focus + offset
+
+func _update_occlusion() -> void:
+	for mesh in _hidden_meshes:
+		if is_instance_valid(mesh):
+			mesh.transparency = 0
+	_hidden_meshes.clear()
+	
+	var space := get_world_3d().direct_space_state
+	var origin := cam.global_position
+	var dest := target.global_position + Vector3(0, 0.8, 0)
+	
+	var query := PhysicsRayQueryParameters3D.create(origin, dest)
+	query.exclude = [target.get_rid()] if target is CollisionObject3D else []
+	
+	var hit := space.intersect_ray(query)
+	if hit.is_empty():
+		return
+	
+	var collider: Node = hit.collider
+	if not collider.is_in_group("occluder"):
+		return
+	
+	for child in collider.find_children("*", "GeometryInstance3D", true, false):
+		if child is GeometryInstance3D:
+			child.transparency = faded_transparency
+			_hidden_meshes.append(child)
