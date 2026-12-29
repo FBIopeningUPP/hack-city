@@ -402,3 +402,10 @@ transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -3.6, 0.05, -5.5)
 
 [node name="ShopStall" parent="." unique_id=856563345 instance=ExtResource("23")]
 transform = Transform3D(-0.0046463283, 0, 0.9999892, 0, 1, 0, -0.9999892, 0, -0.0046463283, -4.914895, 0.03544569, 8.496497)
+
+[node name="BurgerShop" parent="." instance=ExtResource("23")]
+transform = Transform3D(-0.0046463283, 0, 0.9999892, 0, 1, 0, -0.9999892, 0, -0.0046463283, -4.914895, 0.03544569, -8.5)
+shop_name = "Burger Shop"
+owned = false
+purchase_price = 100
+sell_price = 25
