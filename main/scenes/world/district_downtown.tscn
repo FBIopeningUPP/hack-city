@@ -19,6 +19,7 @@
 [ext_resource type="PackedScene" uid="uid://br5kj1wefnly3" path="res://assets/city/city-kit-roads/Models/FBX format/light-square-double.fbx" id="18"]
 [ext_resource type="Script" uid="uid://dat6nuhv2303o" path="res://scripts/camera/iso_camera.gd" id="19"]
 [ext_resource type="PackedScene" path="res://scenes/player/player.tscn" id="20"]
+[ext_resource type="PackedScene" path="res://scenes/vehicles/car.tscn" id="21"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ground"]
 albedo_color = Color(0.28, 0.3, 0.32, 1)
@@ -289,3 +290,6 @@ transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -8.6, 0, 12)
 
 [node name="SpawnPoint" type="Marker3D" parent="." unique_id=981519915]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
+
+[node name="Car" parent="." instance=ExtResource("21")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 7, 0.05, 0.8)

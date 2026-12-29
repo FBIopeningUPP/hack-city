@@ -51,7 +51,7 @@ directional_shadow_max_distance = 80.0
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
 camera = NodePath("../IsoCamera/Camera3D")
 
-[node name="IsoCamera" type="Node3D" parent="." unique_id=1977985685 node_paths=PackedStringArray("target")]
+[node name="IsoCamera" type="Node3D" parent="." unique_id=1977985685 node_paths=PackedStringArray("target") groups=["iso_camera"]]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20, 20, 20)
 script = ExtResource("4")
 target = NodePath("../Player")
