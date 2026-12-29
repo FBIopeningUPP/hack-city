@@ -38,15 +38,17 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 0)
 script = ExtResource("4")
 
 [node name="KeyIcon" type="Sprite3D" parent="InteractPrompt"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.35, 0, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.32, 0)
 billboard = 1
 no_depth_test = true
-pixel_size = 0.006
+pixel_size = 0.0055
 texture = ExtResource("5")
 
 [node name="ActionLabel" type="Label3D" parent="InteractPrompt"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.25, 0, 0)
 billboard = 1
 no_depth_test = true
 pixel_size = 0.004
+outline_modulate = Color(0, 0, 0, 0.85)
+font_size = 36
+outline_size = 10
 text = "Drive"

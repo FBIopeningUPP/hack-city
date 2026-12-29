@@ -36,5 +36,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.9, 0)
 visible = false
 billboard = 1
 no_depth_test = true
-pixel_size = 0.0045
+fixed_size = true
+pixel_size = 0.0009
 outline_size = 8

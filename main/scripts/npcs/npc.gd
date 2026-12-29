@@ -39,6 +39,7 @@ var _speech_timer: float = 0.0
 var _gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
 var _waypoint_index: int = 0
 var _waypoint_dir: int = 1
+var _one_shot_active: bool = false
 
 func _ready() -> void:
 	_home_pos = global_position
@@ -50,12 +51,16 @@ func _ready() -> void:
 
 	if speech_bubble:
 		speech_bubble.visible = false
+		
+	if not anim_player:
+		anim_player = visuals.find_child("AnimationPlayer", true, false) as AnimationPlayer
 
 	if anim_player:
 		for clip in [&"idle", &"walk"]:
 			if anim_player.has_animation(clip):
 				anim_player.get_animation(clip).loop_mode = Animation.LOOP_LINEAR
 		_play_anim(&"idle")
+		anim_player.animation_finished.connect(_on_anim_finished)
 
 
 func _process(delta: float) -> void:
@@ -109,7 +114,17 @@ func _physics_process(delta: float) -> void:
 
 	_last_pos = global_position
 	move_and_slide()
-
+	
+	if not(_one_shot_active):
+		var flat_speed := Vector2(velocity.x, velocity.z).length()
+		if flat_speed > 0.15:
+			_play_anim(&"walk")
+			if anim_player:
+				anim_player.speed_scale = clampf(flat_speed / walk_clip_speed, 0.6, 1.5)
+		else:
+			_play_anim(&"idle")
+			if anim_player:
+				anim_player.speed_scale = 1.0
 
 func _pick_next_spot() -> void:
 	if waypoints.size() > 0:
@@ -141,6 +156,7 @@ func _on_talked(by: Node3D) -> void:
 	_wait_timer = speech_duration + 0.5
 	_play_anim(&"idle")
 	if anim_player and anim_player.has_animation(talk_anim):
+		_one_shot_active = true
 		anim_player.speed_scale = 1.0
 		anim_player.get_animation(talk_anim).loop_mode = Animation.LOOP_NONE
 		anim_player.play(talk_anim, 0.1)
@@ -158,3 +174,8 @@ func _on_talked(by: Node3D) -> void:
 func _play_anim(clip: StringName) -> void:
 	if anim_player and anim_player.has_animation(clip) and anim_player.current_animation != clip:
 		anim_player.play(clip, 0.15)
+
+func _on_anim_finished(clip: StringName) -> void:
+	if _one_shot_active and clip == talk_anim:
+		_one_shot_active = false
+		_play_anim(&"idle")
