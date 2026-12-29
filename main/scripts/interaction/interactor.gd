@@ -17,6 +17,7 @@ func _physics_process(delta: float) -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_action_pressed("interact") and _current:
+		get_viewport().set_input_as_handled()
 		_current.interact(owned_body)
 	
 func _on_area_entered(area: Area3D) -> void:
