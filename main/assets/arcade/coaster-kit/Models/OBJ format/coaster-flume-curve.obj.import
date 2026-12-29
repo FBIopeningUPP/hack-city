@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cktgieqoulupt"
+path="res://.godot/imported/coaster-flume-curve.obj-272bf3ea8f4bbc0d60b5ccaeb77241ee.mesh"
+
+[deps]
+
+files=["res://.godot/imported/coaster-flume-curve.obj-272bf3ea8f4bbc0d60b5ccaeb77241ee.mesh"]
+
+source_file="res://assets/arcade/coaster-kit/Models/OBJ format/coaster-flume-curve.obj"
+dest_files=["res://.godot/imported/coaster-flume-curve.obj-272bf3ea8f4bbc0d60b5ccaeb77241ee.mesh", "res://.godot/imported/coaster-flume-curve.obj-272bf3ea8f4bbc0d60b5ccaeb77241ee.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

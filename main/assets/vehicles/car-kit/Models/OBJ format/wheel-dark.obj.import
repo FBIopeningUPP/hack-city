@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bbq8tfusrjpjt"
+path="res://.godot/imported/wheel-dark.obj-81c8d7d5c900344b9f8b50a1a6e67f5b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/wheel-dark.obj-81c8d7d5c900344b9f8b50a1a6e67f5b.mesh"]
+
+source_file="res://assets/vehicles/car-kit/Models/OBJ format/wheel-dark.obj"
+dest_files=["res://.godot/imported/wheel-dark.obj-81c8d7d5c900344b9f8b50a1a6e67f5b.mesh", "res://.godot/imported/wheel-dark.obj-81c8d7d5c900344b9f8b50a1a6e67f5b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

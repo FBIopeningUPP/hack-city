@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cetrewsfyru1t"
+path="res://.godot/imported/support-large-skew.obj-85613fa89e64b5cc33fef1c93d9da985.mesh"
+
+[deps]
+
+files=["res://.godot/imported/support-large-skew.obj-85613fa89e64b5cc33fef1c93d9da985.mesh"]
+
+source_file="res://assets/arcade/coaster-kit/Models/OBJ format/support-large-skew.obj"
+dest_files=["res://.godot/imported/support-large-skew.obj-85613fa89e64b5cc33fef1c93d9da985.mesh", "res://.godot/imported/support-large-skew.obj-85613fa89e64b5cc33fef1c93d9da985.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

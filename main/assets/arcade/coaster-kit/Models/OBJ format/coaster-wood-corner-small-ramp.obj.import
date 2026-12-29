@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://s23vl4fbw58j"
+path="res://.godot/imported/coaster-wood-corner-small-ramp.obj-905beaec5ec5562c629d9d35cd5dcc7f.mesh"
+
+[deps]
+
+files=["res://.godot/imported/coaster-wood-corner-small-ramp.obj-905beaec5ec5562c629d9d35cd5dcc7f.mesh"]
+
+source_file="res://assets/arcade/coaster-kit/Models/OBJ format/coaster-wood-corner-small-ramp.obj"
+dest_files=["res://.godot/imported/coaster-wood-corner-small-ramp.obj-905beaec5ec5562c629d9d35cd5dcc7f.mesh", "res://.godot/imported/coaster-wood-corner-small-ramp.obj-905beaec5ec5562c629d9d35cd5dcc7f.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

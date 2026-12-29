@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ca4guuplqm3f4"
+path="res://.godot/imported/campfire_planks.obj-3a8b6d3c0601c63c948861f680ce7686.mesh"
+
+[deps]
+
+files=["res://.godot/imported/campfire_planks.obj-3a8b6d3c0601c63c948861f680ce7686.mesh"]
+
+source_file="res://assets/city/nature-kit/Models/OBJ format/campfire_planks.obj"
+dest_files=["res://.godot/imported/campfire_planks.obj-3a8b6d3c0601c63c948861f680ce7686.mesh", "res://.godot/imported/campfire_planks.obj-3a8b6d3c0601c63c948861f680ce7686.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

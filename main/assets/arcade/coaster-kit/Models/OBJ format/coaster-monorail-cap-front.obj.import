@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b62jl8dmh6e2h"
+path="res://.godot/imported/coaster-monorail-cap-front.obj-a07800df94abd454a933be45c4a61cb3.mesh"
+
+[deps]
+
+files=["res://.godot/imported/coaster-monorail-cap-front.obj-a07800df94abd454a933be45c4a61cb3.mesh"]
+
+source_file="res://assets/arcade/coaster-kit/Models/OBJ format/coaster-monorail-cap-front.obj"
+dest_files=["res://.godot/imported/coaster-monorail-cap-front.obj-a07800df94abd454a933be45c4a61cb3.mesh", "res://.godot/imported/coaster-monorail-cap-front.obj-a07800df94abd454a933be45c4a61cb3.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

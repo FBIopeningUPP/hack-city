@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cnp6ju760arxw"
+path="res://.godot/imported/low-detail-building-wide-b.obj-5147b40792997767c088f651ea7a5aec.mesh"
+
+[deps]
+
+files=["res://.godot/imported/low-detail-building-wide-b.obj-5147b40792997767c088f651ea7a5aec.mesh"]
+
+source_file="res://assets/city/city-kit-commercial/Models/OBJ format/low-detail-building-wide-b.obj"
+dest_files=["res://.godot/imported/low-detail-building-wide-b.obj-5147b40792997767c088f651ea7a5aec.mesh", "res://.godot/imported/low-detail-building-wide-b.obj-5147b40792997767c088f651ea7a5aec.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dks6a8v4dah8j"
+path="res://.godot/imported/railroad-straight-hill-beginning.obj-6d3abeb2950ce0387d961e40b95dceb7.mesh"
+
+[deps]
+
+files=["res://.godot/imported/railroad-straight-hill-beginning.obj-6d3abeb2950ce0387d961e40b95dceb7.mesh"]
+
+source_file="res://assets/trains/train-kit/Models/OBJ format/railroad-straight-hill-beginning.obj"
+dest_files=["res://.godot/imported/railroad-straight-hill-beginning.obj-6d3abeb2950ce0387d961e40b95dceb7.mesh", "res://.godot/imported/railroad-straight-hill-beginning.obj-6d3abeb2950ce0387d961e40b95dceb7.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

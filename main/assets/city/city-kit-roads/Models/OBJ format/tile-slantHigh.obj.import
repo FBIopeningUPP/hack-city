@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dfxhl1h7x6dac"
+path="res://.godot/imported/tile-slantHigh.obj-e8b1812ced57a6bfe6fa32d9c58382cf.mesh"
+
+[deps]
+
+files=["res://.godot/imported/tile-slantHigh.obj-e8b1812ced57a6bfe6fa32d9c58382cf.mesh"]
+
+source_file="res://assets/city/city-kit-roads/Models/OBJ format/tile-slantHigh.obj"
+dest_files=["res://.godot/imported/tile-slantHigh.obj-e8b1812ced57a6bfe6fa32d9c58382cf.mesh", "res://.godot/imported/tile-slantHigh.obj-e8b1812ced57a6bfe6fa32d9c58382cf.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

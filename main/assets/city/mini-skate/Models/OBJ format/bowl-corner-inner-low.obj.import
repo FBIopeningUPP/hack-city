@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://dwt38mioitrk8"
+path="res://.godot/imported/bowl-corner-inner-low.obj-45a9ad445c46e2ceebd1a4de5d4376e6.mesh"
+
+[deps]
+
+files=["res://.godot/imported/bowl-corner-inner-low.obj-45a9ad445c46e2ceebd1a4de5d4376e6.mesh"]
+
+source_file="res://assets/city/mini-skate/Models/OBJ format/bowl-corner-inner-low.obj"
+dest_files=["res://.godot/imported/bowl-corner-inner-low.obj-45a9ad445c46e2ceebd1a4de5d4376e6.mesh", "res://.godot/imported/bowl-corner-inner-low.obj-45a9ad445c46e2ceebd1a4de5d4376e6.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

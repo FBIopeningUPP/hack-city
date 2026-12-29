@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://do0hp3qp7sbr5"
+path="res://.godot/imported/railroad-straight-hill-complete-half.obj-9097a0f0829b2ac2c2c3d7ca8e86f6da.mesh"
+
+[deps]
+
+files=["res://.godot/imported/railroad-straight-hill-complete-half.obj-9097a0f0829b2ac2c2c3d7ca8e86f6da.mesh"]
+
+source_file="res://assets/trains/train-kit/Models/OBJ format/railroad-straight-hill-complete-half.obj"
+dest_files=["res://.godot/imported/railroad-straight-hill-complete-half.obj-9097a0f0829b2ac2c2c3d7ca8e86f6da.mesh", "res://.godot/imported/railroad-straight-hill-complete-half.obj-9097a0f0829b2ac2c2c3d7ca8e86f6da.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

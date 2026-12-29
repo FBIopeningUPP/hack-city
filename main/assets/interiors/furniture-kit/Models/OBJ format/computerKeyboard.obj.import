@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://di2qv02mnuuib"
+path="res://.godot/imported/computerKeyboard.obj-8c284d6f5351c275fe3883f13d1d0466.mesh"
+
+[deps]
+
+files=["res://.godot/imported/computerKeyboard.obj-8c284d6f5351c275fe3883f13d1d0466.mesh"]
+
+source_file="res://assets/interiors/furniture-kit/Models/OBJ format/computerKeyboard.obj"
+dest_files=["res://.godot/imported/computerKeyboard.obj-8c284d6f5351c275fe3883f13d1d0466.mesh", "res://.godot/imported/computerKeyboard.obj-8c284d6f5351c275fe3883f13d1d0466.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

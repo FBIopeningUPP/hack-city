@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bl18alge7hgbb"
+path="res://.godot/imported/taxi.obj-ba3148808b6b69ab111d91fe1aff8cde.mesh"
+
+[deps]
+
+files=["res://.godot/imported/taxi.obj-ba3148808b6b69ab111d91fe1aff8cde.mesh"]
+
+source_file="res://assets/vehicles/car-kit/Models/OBJ format/taxi.obj"
+dest_files=["res://.godot/imported/taxi.obj-ba3148808b6b69ab111d91fe1aff8cde.mesh", "res://.godot/imported/taxi.obj-ba3148808b6b69ab111d91fe1aff8cde.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

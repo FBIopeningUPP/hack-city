@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://csp05kd61u8uj"
+path="res://.godot/imported/roadStraightLongBump.obj-3f0d88192fbd383cb6b2a2d0b6f52ea8.mesh"
+
+[deps]
+
+files=["res://.godot/imported/roadStraightLongBump.obj-3f0d88192fbd383cb6b2a2d0b6f52ea8.mesh"]
+
+source_file="res://assets/vehicles/racing-kit/Models/OBJ format/roadStraightLongBump.obj"
+dest_files=["res://.godot/imported/roadStraightLongBump.obj-3f0d88192fbd383cb6b2a2d0b6f52ea8.mesh", "res://.godot/imported/roadStraightLongBump.obj-3f0d88192fbd383cb6b2a2d0b6f52ea8.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

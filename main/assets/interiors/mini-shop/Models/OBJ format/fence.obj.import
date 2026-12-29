@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://cd5o4sm6jg8l"
+path="res://.godot/imported/fence.obj-7408ecab4503f1089c96bdb7c13f437d.mesh"
+
+[deps]
+
+files=["res://.godot/imported/fence.obj-7408ecab4503f1089c96bdb7c13f437d.mesh"]
+
+source_file="res://assets/interiors/mini-shop/Models/OBJ format/fence.obj"
+dest_files=["res://.godot/imported/fence.obj-7408ecab4503f1089c96bdb7c13f437d.mesh", "res://.godot/imported/fence.obj-7408ecab4503f1089c96bdb7c13f437d.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

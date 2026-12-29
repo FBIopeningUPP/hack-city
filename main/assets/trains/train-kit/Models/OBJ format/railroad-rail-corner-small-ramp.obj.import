@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bbrx3gn1vilsu"
+path="res://.godot/imported/railroad-rail-corner-small-ramp.obj-4b528ded0c4c80caf01202b7c1889187.mesh"
+
+[deps]
+
+files=["res://.godot/imported/railroad-rail-corner-small-ramp.obj-4b528ded0c4c80caf01202b7c1889187.mesh"]
+
+source_file="res://assets/trains/train-kit/Models/OBJ format/railroad-rail-corner-small-ramp.obj"
+dest_files=["res://.godot/imported/railroad-rail-corner-small-ramp.obj-4b528ded0c4c80caf01202b7c1889187.mesh", "res://.godot/imported/railroad-rail-corner-small-ramp.obj-4b528ded0c4c80caf01202b7c1889187.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

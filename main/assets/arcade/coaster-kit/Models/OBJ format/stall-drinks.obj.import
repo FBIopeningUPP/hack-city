@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bwuuipols5mrb"
+path="res://.godot/imported/stall-drinks.obj-26bb7fc9dce5e0490ac1ccda21b183fc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/stall-drinks.obj-26bb7fc9dce5e0490ac1ccda21b183fc.mesh"]
+
+source_file="res://assets/arcade/coaster-kit/Models/OBJ format/stall-drinks.obj"
+dest_files=["res://.godot/imported/stall-drinks.obj-26bb7fc9dce5e0490ac1ccda21b183fc.mesh", "res://.godot/imported/stall-drinks.obj-26bb7fc9dce5e0490ac1ccda21b183fc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

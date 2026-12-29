@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://q5e3r3nktqdi"
+path="res://.godot/imported/fish-bones.obj-af11fe9c53cf11aa6f7578006c64e7a8.mesh"
+
+[deps]
+
+files=["res://.godot/imported/fish-bones.obj-af11fe9c53cf11aa6f7578006c64e7a8.mesh"]
+
+source_file="res://assets/interiors/food-kit/Models/OBJ format/fish-bones.obj"
+dest_files=["res://.godot/imported/fish-bones.obj-af11fe9c53cf11aa6f7578006c64e7a8.mesh", "res://.godot/imported/fish-bones.obj-af11fe9c53cf11aa6f7578006c64e7a8.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

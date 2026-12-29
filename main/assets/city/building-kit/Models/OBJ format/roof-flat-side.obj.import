@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://f7xkw78qe1jg"
+path="res://.godot/imported/roof-flat-side.obj-814a2c4bb2b104553fd7b381d99438cc.mesh"
+
+[deps]
+
+files=["res://.godot/imported/roof-flat-side.obj-814a2c4bb2b104553fd7b381d99438cc.mesh"]
+
+source_file="res://assets/city/building-kit/Models/OBJ format/roof-flat-side.obj"
+dest_files=["res://.godot/imported/roof-flat-side.obj-814a2c4bb2b104553fd7b381d99438cc.mesh", "res://.godot/imported/roof-flat-side.obj-814a2c4bb2b104553fd7b381d99438cc.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

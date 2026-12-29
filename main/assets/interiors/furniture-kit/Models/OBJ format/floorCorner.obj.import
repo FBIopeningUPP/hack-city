@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://k421hxdbiu8b"
+path="res://.godot/imported/floorCorner.obj-01f203847b42637d3a771f3139c47218.mesh"
+
+[deps]
+
+files=["res://.godot/imported/floorCorner.obj-01f203847b42637d3a771f3139c47218.mesh"]
+
+source_file="res://assets/interiors/furniture-kit/Models/OBJ format/floorCorner.obj"
+dest_files=["res://.godot/imported/floorCorner.obj-01f203847b42637d3a771f3139c47218.mesh", "res://.godot/imported/floorCorner.obj-01f203847b42637d3a771f3139c47218.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

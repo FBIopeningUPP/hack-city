@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://uh1hen7ug3ys"
+path="res://.godot/imported/obstacle-end.obj-5b76d7db622fa9d2e60b976c11e71d53.mesh"
+
+[deps]
+
+files=["res://.godot/imported/obstacle-end.obj-5b76d7db622fa9d2e60b976c11e71d53.mesh"]
+
+source_file="res://assets/city/mini-skate/Models/OBJ format/obstacle-end.obj"
+dest_files=["res://.godot/imported/obstacle-end.obj-5b76d7db622fa9d2e60b976c11e71d53.mesh", "res://.godot/imported/obstacle-end.obj-5b76d7db622fa9d2e60b976c11e71d53.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

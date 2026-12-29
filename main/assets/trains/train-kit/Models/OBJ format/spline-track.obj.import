@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://ci88if3cn85os"
+path="res://.godot/imported/spline-track.obj-7f61250f56643650afb70e205c2f73fd.mesh"
+
+[deps]
+
+files=["res://.godot/imported/spline-track.obj-7f61250f56643650afb70e205c2f73fd.mesh"]
+
+source_file="res://assets/trains/train-kit/Models/OBJ format/spline-track.obj"
+dest_files=["res://.godot/imported/spline-track.obj-7f61250f56643650afb70e205c2f73fd.mesh", "res://.godot/imported/spline-track.obj-7f61250f56643650afb70e205c2f73fd.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

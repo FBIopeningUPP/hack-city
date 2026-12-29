@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://b8py1lsyitnfq"
+path="res://.godot/imported/train-carriage-coal.obj-087c7e6e396121af8def3235a0ddfe9b.mesh"
+
+[deps]
+
+files=["res://.godot/imported/train-carriage-coal.obj-087c7e6e396121af8def3235a0ddfe9b.mesh"]
+
+source_file="res://assets/trains/train-kit/Models/OBJ format/train-carriage-coal.obj"
+dest_files=["res://.godot/imported/train-carriage-coal.obj-087c7e6e396121af8def3235a0ddfe9b.mesh", "res://.godot/imported/train-carriage-coal.obj-087c7e6e396121af8def3235a0ddfe9b.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

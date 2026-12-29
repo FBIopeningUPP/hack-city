@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://boy2gai451h4l"
+path="res://.godot/imported/building-type-c.obj-1061f3aa528b763f842069f1a5173df2.mesh"
+
+[deps]
+
+files=["res://.godot/imported/building-type-c.obj-1061f3aa528b763f842069f1a5173df2.mesh"]
+
+source_file="res://assets/city/city-kit-suburban/Models/OBJ format/building-type-c.obj"
+dest_files=["res://.godot/imported/building-type-c.obj-1061f3aa528b763f842069f1a5173df2.mesh", "res://.godot/imported/building-type-c.obj-1061f3aa528b763f842069f1a5173df2.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

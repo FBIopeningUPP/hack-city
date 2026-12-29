@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://daimc2773enso"
+path="res://.godot/imported/coaster-hanging-straight-skew-left-side.obj-802f7bc650e967ffa9e3b6edf6fb469a.mesh"
+
+[deps]
+
+files=["res://.godot/imported/coaster-hanging-straight-skew-left-side.obj-802f7bc650e967ffa9e3b6edf6fb469a.mesh"]
+
+source_file="res://assets/arcade/coaster-kit/Models/OBJ format/coaster-hanging-straight-skew-left-side.obj"
+dest_files=["res://.godot/imported/coaster-hanging-straight-skew-left-side.obj-802f7bc650e967ffa9e3b6edf6fb469a.mesh", "res://.godot/imported/coaster-hanging-straight-skew-left-side.obj-802f7bc650e967ffa9e3b6edf6fb469a.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

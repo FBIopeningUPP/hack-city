@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://brs537w7naip8"
+path="res://.godot/imported/burger.obj-e907827aa61f4ed396023e8ac5f0e31e.mesh"
+
+[deps]
+
+files=["res://.godot/imported/burger.obj-e907827aa61f4ed396023e8ac5f0e31e.mesh"]
+
+source_file="res://assets/interiors/food-kit/Models/OBJ format/burger.obj"
+dest_files=["res://.godot/imported/burger.obj-e907827aa61f4ed396023e8ac5f0e31e.mesh", "res://.godot/imported/burger.obj-e907827aa61f4ed396023e8ac5f0e31e.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

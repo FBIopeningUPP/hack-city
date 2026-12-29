@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://fcrotw8x8beg"
+path="res://.godot/imported/road-intersection.obj-34cf1309a8edf0f87bfbf0d2fb5b6224.mesh"
+
+[deps]
+
+files=["res://.godot/imported/road-intersection.obj-34cf1309a8edf0f87bfbf0d2fb5b6224.mesh"]
+
+source_file="res://assets/city/city-kit-roads/Models/OBJ format/road-intersection.obj"
+dest_files=["res://.godot/imported/road-intersection.obj-34cf1309a8edf0f87bfbf0d2fb5b6224.mesh", "res://.godot/imported/road-intersection.obj-34cf1309a8edf0f87bfbf0d2fb5b6224.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

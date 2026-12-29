@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://857y0f6p6cnp"
+path="res://.godot/imported/character-male-e.obj-b9b75ca9a9385a8103640d5813faabfb.mesh"
+
+[deps]
+
+files=["res://.godot/imported/character-male-e.obj-b9b75ca9a9385a8103640d5813faabfb.mesh"]
+
+source_file="res://assets/characters/mini-characters/Models/OBJ format/character-male-e.obj"
+dest_files=["res://.godot/imported/character-male-e.obj-b9b75ca9a9385a8103640d5813faabfb.mesh", "res://.godot/imported/character-male-e.obj-b9b75ca9a9385a8103640d5813faabfb.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

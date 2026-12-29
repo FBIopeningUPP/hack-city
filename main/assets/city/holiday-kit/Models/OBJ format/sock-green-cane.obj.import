@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bdxljg2nd87qm"
+path="res://.godot/imported/sock-green-cane.obj-2209ad9f646ffb30d2d48ef96cf8572c.mesh"
+
+[deps]
+
+files=["res://.godot/imported/sock-green-cane.obj-2209ad9f646ffb30d2d48ef96cf8572c.mesh"]
+
+source_file="res://assets/city/holiday-kit/Models/OBJ format/sock-green-cane.obj"
+dest_files=["res://.godot/imported/sock-green-cane.obj-2209ad9f646ffb30d2d48ef96cf8572c.mesh", "res://.godot/imported/sock-green-cane.obj-2209ad9f646ffb30d2d48ef96cf8572c.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

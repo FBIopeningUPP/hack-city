@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://bqj6m8ovavw07"
+path="res://.godot/imported/structure-platform.obj-69c86c2aa12cf3de9e0c5f6d4b9d7aa4.mesh"
+
+[deps]
+
+files=["res://.godot/imported/structure-platform.obj-69c86c2aa12cf3de9e0c5f6d4b9d7aa4.mesh"]
+
+source_file="res://assets/city/mini-skate/Models/OBJ format/structure-platform.obj"
+dest_files=["res://.godot/imported/structure-platform.obj-69c86c2aa12cf3de9e0c5f6d4b9d7aa4.mesh", "res://.godot/imported/structure-platform.obj-69c86c2aa12cf3de9e0c5f6d4b9d7aa4.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false

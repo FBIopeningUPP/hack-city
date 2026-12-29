@@ -1,0 +1,25 @@
+[remap]
+
+importer="wavefront_obj"
+importer_version=1
+type="Mesh"
+uid="uid://drhpa3jx4wpu7"
+path="res://.godot/imported/doorwayFront.obj-a33d83be9ff84124037f1331f91edac2.mesh"
+
+[deps]
+
+files=["res://.godot/imported/doorwayFront.obj-a33d83be9ff84124037f1331f91edac2.mesh"]
+
+source_file="res://assets/interiors/furniture-kit/Models/OBJ format/doorwayFront.obj"
+dest_files=["res://.godot/imported/doorwayFront.obj-a33d83be9ff84124037f1331f91edac2.mesh", "res://.godot/imported/doorwayFront.obj-a33d83be9ff84124037f1331f91edac2.mesh"]
+
+[params]
+
+generate_tangents=true
+generate_lods=true
+generate_shadow_mesh=true
+generate_lightmap_uv2=false
+generate_lightmap_uv2_texel_size=0.2
+scale_mesh=Vector3(1, 1, 1)
+offset_mesh=Vector3(0, 0, 0)
+force_disable_mesh_compression=false
