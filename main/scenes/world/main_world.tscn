@@ -7,6 +7,12 @@
 [ext_resource type="PackedScene" uid="uid://uahpsweav1a3" path="res://scenes/ui/hud.tscn" id="5"]
 [ext_resource type="Script" uid="uid://de7m85d3guy4u" path="res://scripts/world/world_streamer.gd" id="6"]
 [ext_resource type="PackedScene" path="res://scenes/world/river_system.tscn" id="7"]
+[ext_resource type="PackedScene" path="res://scenes/world/districts/district_industrial.tscn" id="8"]
+[ext_resource type="PackedScene" path="res://scenes/world/districts/district_train_hub.tscn" id="9"]
+[ext_resource type="PackedScene" path="res://scenes/world/districts/district_f1.tscn" id="10"]
+[ext_resource type="PackedScene" path="res://scenes/world/districts/district_suburbs.tscn" id="11"]
+[ext_resource type="PackedScene" path="res://scenes/world/districts/district_waterfront.tscn" id="12"]
+[ext_resource type="PackedScene" path="res://scenes/world/train_system.tscn" id="13"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1"]
 sky_top_color = Color(0.423529, 0.65098, 0.909804, 1)
@@ -29,6 +35,17 @@ glow_enabled = true
 glow_intensity = 0.25
 glow_bloom = 0.08
 
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_worldground"]
+albedo_color = Color(0.27, 0.33, 0.26, 1)
+roughness = 1.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_worldground"]
+material = SubResource("StandardMaterial3D_worldground")
+size = Vector3(1600, 1, 1200)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_worldground"]
+size = Vector3(1600, 1, 1200)
+
 [node name="MainWorld" type="Node3D" unique_id=433680674 node_paths=PackedStringArray("starting_district", "player", "iso_camera")]
 script = ExtResource("1")
 starting_district = NodePath("Districts/DistrictDowntown")
@@ -46,12 +63,37 @@ shadow_enabled = true
 shadow_blur = 1.5
 directional_shadow_max_distance = 80.0
 
+[node name="WorldGround" type="StaticBody3D" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="WorldGround"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.55, 0)
+mesh = SubResource("BoxMesh_worldground")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WorldGround"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.55, 0)
+shape = SubResource("BoxShape3D_worldground")
+
 [node name="Districts" type="Node3D" parent="." unique_id=620802604 node_paths=PackedStringArray("target")]
 script = ExtResource("6")
 target = NodePath("../IsoCamera")
-view_distance = 320.0
+view_distance = 420.0
 
 [node name="DistrictDowntown" parent="Districts" unique_id=1574720496 instance=ExtResource("2")]
+
+[node name="DistrictIndustrial" parent="Districts" instance=ExtResource("8")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -220, 0, -140)
+
+[node name="DistrictTrainHub" parent="Districts" instance=ExtResource("9")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -140)
+
+[node name="DistrictF1" parent="Districts" instance=ExtResource("10")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 220, 0, -140)
+
+[node name="DistrictSuburbs" parent="Districts" instance=ExtResource("11")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -220, 0, 20)
+
+[node name="DistrictWaterfront" parent="Districts" instance=ExtResource("12")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 220, 0, 20)
 
 [node name="Player" parent="." unique_id=1742036201 node_paths=PackedStringArray("camera") instance=ExtResource("3")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 0)
@@ -65,9 +107,12 @@ script = ExtResource("4")
 projection = 1
 size = 18.0
 near = 0.1
-far = 200.0
+far = 800.0
 
 [node name="HUD" parent="." unique_id=987576514 instance=ExtResource("5")]
 
 [node name="RiverSystem" parent="." unique_id=2131013649 instance=ExtResource("7")]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 38)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 135)
+
+[node name="TrainSystem" parent="." instance=ExtResource("13")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -40)

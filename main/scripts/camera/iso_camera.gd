@@ -11,7 +11,7 @@ extends Node3D
 @export var max_pitch: float = -15.0
 
 @export_group("Eye View (First Person)")
-@export var eye_height: float = 1.45
+@export var eye_height: float = 0.58
 @export var eye_fov: float = 70.0
 @export var look_sensitivity: float = 0.18
 @export var eye_min_pitch: float = -70.0

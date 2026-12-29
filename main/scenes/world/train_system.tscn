@@ -1,0 +1,549 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/road_builder.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/trains/train-kit/Models/FBX format/railroad-straight.fbx" id="2"]
+[ext_resource type="Script" path="res://scripts/world/train_agent.gd" id="3"]
+[ext_resource type="PackedScene" path="res://assets/trains/train-kit/Models/FBX format/train-electric-city-a.fbx" id="4"]
+[ext_resource type="Script" uid="uid://dkuo84ga4wdcy" path="res://scripts/interaction/interactable.gd" id="5"]
+
+[sub_resource type="Curve3D" id="Curve3D_rail"]
+_data = {
+"points": PackedVector3Array(0, 0, 0, 0, 0, 0, -320, 0.2, 0, 0, 0, 0, 0, 0, 0, 320, 0.2, 0),
+"tilts": PackedFloat32Array(0, 0)
+}
+point_count = 2
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_board"]
+radius = 3.0
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ballast"]
+albedo_color = Color(0.32, 0.33, 0.32, 1)
+roughness = 1.0
+
+[sub_resource type="BoxMesh" id="BoxMesh_trackbed"]
+material = SubResource("StandardMaterial3D_ballast")
+size = Vector3(640, 0.6, 4)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_trackbed"]
+size = Vector3(640, 0.6, 4)
+
+[node name="TrainSystem" type="Node3D"]
+
+[node name="Tracks" type="Node3D" parent="." node_paths=PackedStringArray("road_scene")]
+script = ExtResource("1")
+road_scene = ExtResource("2")
+count = 160
+spacing = 4.0
+direction = Vector3(1, 0, 0)
+
+[node name="TrackPiece0" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -318, 0.0, 0)
+
+[node name="TrackPiece1" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -314, 0.0, 0)
+
+[node name="TrackPiece2" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -310, 0.0, 0)
+
+[node name="TrackPiece3" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -306, 0.0, 0)
+
+[node name="TrackPiece4" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -302, 0.0, 0)
+
+[node name="TrackPiece5" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -298, 0.0, 0)
+
+[node name="TrackPiece6" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -294, 0.0, 0)
+
+[node name="TrackPiece7" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -290, 0.0, 0)
+
+[node name="TrackPiece8" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -286, 0.0, 0)
+
+[node name="TrackPiece9" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -282, 0.0, 0)
+
+[node name="TrackPiece10" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -278, 0.0, 0)
+
+[node name="TrackPiece11" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -274, 0.0, 0)
+
+[node name="TrackPiece12" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -270, 0.0, 0)
+
+[node name="TrackPiece13" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -266, 0.0, 0)
+
+[node name="TrackPiece14" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -262, 0.0, 0)
+
+[node name="TrackPiece15" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -258, 0.0, 0)
+
+[node name="TrackPiece16" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -254, 0.0, 0)
+
+[node name="TrackPiece17" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -250, 0.0, 0)
+
+[node name="TrackPiece18" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -246, 0.0, 0)
+
+[node name="TrackPiece19" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -242, 0.0, 0)
+
+[node name="TrackPiece20" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -238, 0.0, 0)
+
+[node name="TrackPiece21" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -234, 0.0, 0)
+
+[node name="TrackPiece22" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -230, 0.0, 0)
+
+[node name="TrackPiece23" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -226, 0.0, 0)
+
+[node name="TrackPiece24" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -222, 0.0, 0)
+
+[node name="TrackPiece25" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -218, 0.0, 0)
+
+[node name="TrackPiece26" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -214, 0.0, 0)
+
+[node name="TrackPiece27" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -210, 0.0, 0)
+
+[node name="TrackPiece28" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -206, 0.0, 0)
+
+[node name="TrackPiece29" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -202, 0.0, 0)
+
+[node name="TrackPiece30" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -198, 0.0, 0)
+
+[node name="TrackPiece31" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -194, 0.0, 0)
+
+[node name="TrackPiece32" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -190, 0.0, 0)
+
+[node name="TrackPiece33" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -186, 0.0, 0)
+
+[node name="TrackPiece34" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -182, 0.0, 0)
+
+[node name="TrackPiece35" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -178, 0.0, 0)
+
+[node name="TrackPiece36" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -174, 0.0, 0)
+
+[node name="TrackPiece37" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -170, 0.0, 0)
+
+[node name="TrackPiece38" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -166, 0.0, 0)
+
+[node name="TrackPiece39" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -162, 0.0, 0)
+
+[node name="TrackPiece40" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -158, 0.0, 0)
+
+[node name="TrackPiece41" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -154, 0.0, 0)
+
+[node name="TrackPiece42" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -150, 0.0, 0)
+
+[node name="TrackPiece43" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -146, 0.0, 0)
+
+[node name="TrackPiece44" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -142, 0.0, 0)
+
+[node name="TrackPiece45" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -138, 0.0, 0)
+
+[node name="TrackPiece46" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -134, 0.0, 0)
+
+[node name="TrackPiece47" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -130, 0.0, 0)
+
+[node name="TrackPiece48" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -126, 0.0, 0)
+
+[node name="TrackPiece49" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -122, 0.0, 0)
+
+[node name="TrackPiece50" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -118, 0.0, 0)
+
+[node name="TrackPiece51" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -114, 0.0, 0)
+
+[node name="TrackPiece52" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -110, 0.0, 0)
+
+[node name="TrackPiece53" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -106, 0.0, 0)
+
+[node name="TrackPiece54" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -102, 0.0, 0)
+
+[node name="TrackPiece55" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -98, 0.0, 0)
+
+[node name="TrackPiece56" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -94, 0.0, 0)
+
+[node name="TrackPiece57" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -90, 0.0, 0)
+
+[node name="TrackPiece58" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -86, 0.0, 0)
+
+[node name="TrackPiece59" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -82, 0.0, 0)
+
+[node name="TrackPiece60" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -78, 0.0, 0)
+
+[node name="TrackPiece61" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -74, 0.0, 0)
+
+[node name="TrackPiece62" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -70, 0.0, 0)
+
+[node name="TrackPiece63" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -66, 0.0, 0)
+
+[node name="TrackPiece64" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -62, 0.0, 0)
+
+[node name="TrackPiece65" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -58, 0.0, 0)
+
+[node name="TrackPiece66" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -54, 0.0, 0)
+
+[node name="TrackPiece67" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -50, 0.0, 0)
+
+[node name="TrackPiece68" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -46, 0.0, 0)
+
+[node name="TrackPiece69" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -42, 0.0, 0)
+
+[node name="TrackPiece70" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -38, 0.0, 0)
+
+[node name="TrackPiece71" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -34, 0.0, 0)
+
+[node name="TrackPiece72" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -30, 0.0, 0)
+
+[node name="TrackPiece73" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -26, 0.0, 0)
+
+[node name="TrackPiece74" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -22, 0.0, 0)
+
+[node name="TrackPiece75" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -18, 0.0, 0)
+
+[node name="TrackPiece76" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -14, 0.0, 0)
+
+[node name="TrackPiece77" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -10, 0.0, 0)
+
+[node name="TrackPiece78" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -6, 0.0, 0)
+
+[node name="TrackPiece79" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, -2, 0.0, 0)
+
+[node name="TrackPiece80" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 2, 0.0, 0)
+
+[node name="TrackPiece81" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 6, 0.0, 0)
+
+[node name="TrackPiece82" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 10, 0.0, 0)
+
+[node name="TrackPiece83" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 14, 0.0, 0)
+
+[node name="TrackPiece84" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 18, 0.0, 0)
+
+[node name="TrackPiece85" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 22, 0.0, 0)
+
+[node name="TrackPiece86" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 26, 0.0, 0)
+
+[node name="TrackPiece87" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 30, 0.0, 0)
+
+[node name="TrackPiece88" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 34, 0.0, 0)
+
+[node name="TrackPiece89" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 38, 0.0, 0)
+
+[node name="TrackPiece90" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 42, 0.0, 0)
+
+[node name="TrackPiece91" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 46, 0.0, 0)
+
+[node name="TrackPiece92" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 50, 0.0, 0)
+
+[node name="TrackPiece93" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 54, 0.0, 0)
+
+[node name="TrackPiece94" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 58, 0.0, 0)
+
+[node name="TrackPiece95" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 62, 0.0, 0)
+
+[node name="TrackPiece96" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 66, 0.0, 0)
+
+[node name="TrackPiece97" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 70, 0.0, 0)
+
+[node name="TrackPiece98" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 74, 0.0, 0)
+
+[node name="TrackPiece99" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 78, 0.0, 0)
+
+[node name="TrackPiece100" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 82, 0.0, 0)
+
+[node name="TrackPiece101" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 86, 0.0, 0)
+
+[node name="TrackPiece102" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 90, 0.0, 0)
+
+[node name="TrackPiece103" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 94, 0.0, 0)
+
+[node name="TrackPiece104" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 98, 0.0, 0)
+
+[node name="TrackPiece105" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 102, 0.0, 0)
+
+[node name="TrackPiece106" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 106, 0.0, 0)
+
+[node name="TrackPiece107" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 110, 0.0, 0)
+
+[node name="TrackPiece108" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 114, 0.0, 0)
+
+[node name="TrackPiece109" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 118, 0.0, 0)
+
+[node name="TrackPiece110" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 122, 0.0, 0)
+
+[node name="TrackPiece111" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 126, 0.0, 0)
+
+[node name="TrackPiece112" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 130, 0.0, 0)
+
+[node name="TrackPiece113" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 134, 0.0, 0)
+
+[node name="TrackPiece114" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 138, 0.0, 0)
+
+[node name="TrackPiece115" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 142, 0.0, 0)
+
+[node name="TrackPiece116" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 146, 0.0, 0)
+
+[node name="TrackPiece117" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 150, 0.0, 0)
+
+[node name="TrackPiece118" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 154, 0.0, 0)
+
+[node name="TrackPiece119" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 158, 0.0, 0)
+
+[node name="TrackPiece120" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 162, 0.0, 0)
+
+[node name="TrackPiece121" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 166, 0.0, 0)
+
+[node name="TrackPiece122" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 170, 0.0, 0)
+
+[node name="TrackPiece123" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 174, 0.0, 0)
+
+[node name="TrackPiece124" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 178, 0.0, 0)
+
+[node name="TrackPiece125" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 182, 0.0, 0)
+
+[node name="TrackPiece126" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 186, 0.0, 0)
+
+[node name="TrackPiece127" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 190, 0.0, 0)
+
+[node name="TrackPiece128" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 194, 0.0, 0)
+
+[node name="TrackPiece129" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 198, 0.0, 0)
+
+[node name="TrackPiece130" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 202, 0.0, 0)
+
+[node name="TrackPiece131" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 206, 0.0, 0)
+
+[node name="TrackPiece132" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 210, 0.0, 0)
+
+[node name="TrackPiece133" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 214, 0.0, 0)
+
+[node name="TrackPiece134" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 218, 0.0, 0)
+
+[node name="TrackPiece135" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 222, 0.0, 0)
+
+[node name="TrackPiece136" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 226, 0.0, 0)
+
+[node name="TrackPiece137" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 230, 0.0, 0)
+
+[node name="TrackPiece138" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 234, 0.0, 0)
+
+[node name="TrackPiece139" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 238, 0.0, 0)
+
+[node name="TrackPiece140" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 242, 0.0, 0)
+
+[node name="TrackPiece141" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 246, 0.0, 0)
+
+[node name="TrackPiece142" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 250, 0.0, 0)
+
+[node name="TrackPiece143" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 254, 0.0, 0)
+
+[node name="TrackPiece144" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 258, 0.0, 0)
+
+[node name="TrackPiece145" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 262, 0.0, 0)
+
+[node name="TrackPiece146" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 266, 0.0, 0)
+
+[node name="TrackPiece147" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 270, 0.0, 0)
+
+[node name="TrackPiece148" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 274, 0.0, 0)
+
+[node name="TrackPiece149" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 278, 0.0, 0)
+
+[node name="TrackPiece150" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 282, 0.0, 0)
+
+[node name="TrackPiece151" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 286, 0.0, 0)
+
+[node name="TrackPiece152" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 290, 0.0, 0)
+
+[node name="TrackPiece153" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 294, 0.0, 0)
+
+[node name="TrackPiece154" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 298, 0.0, 0)
+
+[node name="TrackPiece155" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 302, 0.0, 0)
+
+[node name="TrackPiece156" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 306, 0.0, 0)
+
+[node name="TrackPiece157" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 310, 0.0, 0)
+
+[node name="TrackPiece158" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 314, 0.0, 0)
+
+[node name="TrackPiece159" parent="Tracks" instance=ExtResource("2")]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 318, 0.0, 0)
+
+[node name="TrackGround" type="StaticBody3D" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="TrackGround"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.32, 0)
+mesh = SubResource("BoxMesh_trackbed")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TrackGround"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.32, 0)
+shape = SubResource("BoxShape3D_trackbed")
+
+[node name="RailLine" type="Path3D" parent="."]
+curve = SubResource("Curve3D_rail")
+
+[node name="Train" type="PathFollow3D" parent="RailLine"]
+script = ExtResource("3")
+
+[node name="Visuals" type="Node3D" parent="RailLine/Train"]
+
+[node name="Model" parent="RailLine/Train/Visuals" instance=ExtResource("4")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
+
+[node name="BoardInteract" type="Area3D" parent="RailLine/Train"]
+script = ExtResource("5")
+prompt_text = "Ride Train"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RailLine/Train/BoardInteract"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+shape = SubResource("SphereShape3D_board")
+
+[node name="ExitPoint" type="Marker3D" parent="RailLine/Train"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.2, 2.5)
