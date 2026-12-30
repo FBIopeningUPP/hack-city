@@ -14,6 +14,7 @@ extends CharacterBody3D
 @onready var door_interact: Interactable = $DoorInteract
 @onready var exit_point: Marker3D = $ExitPoint
 @onready var visuals: Node3D = $Visuals
+@onready var headlights: Node3D = get_node_or_null("Headlights")
 
 @export_group("Feel")
 @export var body_roll_deg: float = 6.4
@@ -36,6 +37,10 @@ var _gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
 
 func _ready() -> void:
 	door_interact.interacted.connect(_on_door_interacted)
+	var cycle := get_tree().get_first_node_in_group("day_night") as DayNightCycle
+	if cycle and headlights:
+		cycle.time_updated.connect(_on_time_updated)
+		_on_time_updated(cycle.current_hour)
 
 func _unhandled_input(event: InputEvent) -> void:
 	if driver and event.is_action_pressed("interact"):
@@ -158,3 +163,7 @@ func exit_car() -> void:
 	
 	driver = null
 	door_interact.enabled = true
+
+func _on_time_updated(hour: float) -> void:
+	if headlights:
+		headlights.visible = hour >= 18 or hour < 6
