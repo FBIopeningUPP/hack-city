@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" path="res://scenes/world/districts/district_suburbs.tscn" id="11"]
 [ext_resource type="PackedScene" path="res://scenes/world/districts/district_waterfront.tscn" id="12"]
 [ext_resource type="PackedScene" path="res://scenes/world/train_system.tscn" id="13"]
+[ext_resource type="Script" path="res://scripts/world/day_night_cycle.gd" id="14"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1"]
 sky_top_color = Color(0.423529, 0.65098, 0.909804, 1)
@@ -116,3 +117,6 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 135)
 
 [node name="TrainSystem" parent="." instance=ExtResource("13")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -40)
+
+[node name="DayNightCycle" type="Node" parent="."]
+script = ExtResource("14")
