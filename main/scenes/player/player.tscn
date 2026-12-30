@@ -9,8 +9,8 @@
 [ext_resource type="Script" path="res://scripts/ui/world_sprite.gd" id="keysprite"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_1"]
-radius = 0.25
-height = 1.0
+radius = 0.36
+height = 1.35
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_interactor"]
 radius = 1.6
@@ -20,10 +20,11 @@ script = ExtResource("1")
 anim_player = NodePath("Visuals/character-male-a/AnimationPlayer")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.675, 0)
 shape = SubResource("CapsuleShape3D_1")
 
 [node name="Visuals" type="Node3D" parent="."]
+transform = Transform3D(1.65, 0, 0, 0, 1.65, 0, 0, 0, 1.65, 0, 0, 0)
 
 [node name="character-male-a" parent="Visuals" instance=ExtResource("2")]
 transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, 0, 0, 0)
@@ -36,7 +37,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
 shape = SubResource("SphereShape3D_interactor")
 
 [node name="InteractPrompt" type="Node3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.1, 0)
 script = ExtResource("4")
 
 [node name="KeyIcon" type="Sprite3D" parent="InteractPrompt"]

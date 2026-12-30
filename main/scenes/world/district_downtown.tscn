@@ -294,7 +294,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
 shape = SubResource("CylinderShape3D_lamp")
 
 [node name="Tree1" parent="Props" unique_id=128074300 instance=ExtResource("7")]
-transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, 5.2, 0, 4.4)
+transform = Transform3D(2.1, 0, 0, 0, 2.1, 0, 0, 0, 2.1, 5.2, 0, 4.4)
 
 [node name="Collider" type="StaticBody3D" parent="Props/Tree1" unique_id=234816740]
 
@@ -303,7 +303,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 shape = SubResource("CylinderShape3D_tree")
 
 [node name="Tree2" parent="Props" unique_id=446525039 instance=ExtResource("7")]
-transform = Transform3D(3.2, 0, 0, 0, 3.2, 0, 0, 0, 3.2, -5.5, 0, 5.2)
+transform = Transform3D(2.2, 0, 0, 0, 2.2, 0, 0, 0, 2.2, -5.5, 0, 5.2)
 
 [node name="Collider" type="StaticBody3D" parent="Props/Tree2" unique_id=113863626]
 
@@ -312,7 +312,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 shape = SubResource("CylinderShape3D_tree")
 
 [node name="TreePark1" parent="Props" unique_id=1978638050 instance=ExtResource("7")]
-transform = Transform3D(3.5, 0, 0, 0, 3.5, 0, 0, 0, 3.5, -8.2, 0, 8.2)
+transform = Transform3D(2.4, 0, 0, 0, 2.4, 0, 0, 0, 2.4, -8.2, 0, 8.2)
 
 [node name="Collider" type="StaticBody3D" parent="Props/TreePark1" unique_id=397469113]
 
@@ -321,7 +321,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 shape = SubResource("CylinderShape3D_tree")
 
 [node name="TreePark2" parent="Props" unique_id=368960215 instance=ExtResource("7")]
-transform = Transform3D(2.8, 0, 0, 0, 2.8, 0, 0, 0, 2.8, -11.5, 0, 6.2)
+transform = Transform3D(2.0, 0, 0, 0, 2.0, 0, 0, 0, 2.0, -11.5, 0, 6.2)
 
 [node name="Collider" type="StaticBody3D" parent="Props/TreePark2" unique_id=1022502118]
 
@@ -330,7 +330,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 shape = SubResource("CylinderShape3D_tree")
 
 [node name="TreePark3" parent="Props" unique_id=1282263840 instance=ExtResource("7")]
-transform = Transform3D(3, 0, 0, 0, 3, 0, 0, 0, 3, -5.8, 0, 12.2)
+transform = Transform3D(2.1, 0, 0, 0, 2.1, 0, 0, 0, 2.1, -5.8, 0, 12.2)
 
 [node name="Collider" type="StaticBody3D" parent="Props/TreePark3" unique_id=543114299]
 
@@ -339,7 +339,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 shape = SubResource("CylinderShape3D_tree")
 
 [node name="TreeNE" parent="Props" unique_id=1600909764 instance=ExtResource("7")]
-transform = Transform3D(2.8, 0, 0, 0, 2.8, 0, 0, 0, 2.8, 4.8, 0, -4.6)
+transform = Transform3D(2.0, 0, 0, 0, 2.0, 0, 0, 0, 2.0, 4.8, 0, -4.6)
 
 [node name="Collider" type="StaticBody3D" parent="Props/TreeNE" unique_id=774020333]
 
@@ -348,7 +348,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 shape = SubResource("CylinderShape3D_tree")
 
 [node name="TreeNW" parent="Props" unique_id=2064630608 instance=ExtResource("7")]
-transform = Transform3D(2.8, 0, 0, 0, 2.8, 0, 0, 0, 2.8, -4.8, 0, -4.6)
+transform = Transform3D(2.0, 0, 0, 0, 2.0, 0, 0, 0, 2.0, -4.8, 0, -4.6)
 
 [node name="Collider" type="StaticBody3D" parent="Props/TreeNW" unique_id=230657445]
 
@@ -357,7 +357,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 0)
 shape = SubResource("CylinderShape3D_tree")
 
 [node name="Parasol1" parent="Props" unique_id=805752896 instance=ExtResource("16")]
-transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -10.8, 0, 11.2)
+transform = Transform3D(3.0, 0, 0, 0, 3.0, 0, 0, 0, 3.0, -10.8, 0, 11.2)
 
 [node name="Collider" type="StaticBody3D" parent="Props/Parasol1" unique_id=644659917]
 
@@ -366,7 +366,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
 shape = SubResource("CylinderShape3D_parasol")
 
 [node name="Parasol2" parent="Props" unique_id=997372357 instance=ExtResource("16")]
-transform = Transform3D(4, 0, 0, 0, 4, 0, 0, 0, 4, -8.6, 0, 12)
+transform = Transform3D(3.0, 0, 0, 0, 3.0, 0, 0, 0, 3.0, -8.6, 0, 12)
 
 [node name="Collider" type="StaticBody3D" parent="Props/Parasol2" unique_id=999774728]
 
