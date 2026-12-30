@@ -8,6 +8,8 @@ var money: int = 0
 const SAVE_PATH := "user://save.json"
 var owned_shops: Dictionary = {}
 
+@export var cash_sfx: AudioStream = preload("res://assets/audio/interface-sounds/Audio/confirmation_001.ogg")
+
 func _ready() -> void:
 	money = starting_money
 	load_game()
@@ -22,6 +24,7 @@ func add_money(amount: int) -> void:
 		return
 	money += amount
 	money_changed.emit(money)
+	AudioManager.play_sfx(cash_sfx)
 
 func can_afford(amount: int) -> bool:
 	return money >= amount

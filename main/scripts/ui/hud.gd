@@ -10,6 +10,9 @@ extends CanvasLayer
 @export var day_night: DayNightCycle
 @onready var clock_label: Label = $ClockPanel/MarginContainer/ClockLabel
 
+@onready var speed_panel: PanelContainer = $SpeedPanel
+@onready var speed_label: Label = $SpeedPanel/MarginContainer/SpeedLabel
+
 var _current_interactable: Interactable = null
 
 func _ready() -> void:
@@ -31,9 +34,8 @@ func _ready() -> void:
 	if day_night:
 		day_night.time_updated.connect(_on_time_updated)
 		_on_time_updated(day_night.current_hour)
-
-func _process(_delta: float) -> void:
-	_update_prompt_visibility()
+	
+	speed_panel.visible = false
 
 func _on_money_changed(new_amount: int) -> void:
 	cash_label.text = "$%d" % new_amount
@@ -60,3 +62,13 @@ func _on_time_updated(hour: float) -> void:
 	if h12 == 0:
 		h12 = 12
 	clock_label.text = "%02d:%02d %s" % [h12, m, suffix]
+
+func _process(_delta: float) -> void:
+	var cam := get_tree().get_first_node_in_group("iso_camera") as IsoCamera
+	if cam and cam.target is Car:
+		var car := cam.target as Car
+		var kmh := int(Vector2(car.velocity.x, car.velocity.z).length() * 3.6)
+		speed_label.text = "%d km/h" % kmh
+		speed_panel.visible = true
+	else:
+		speed_panel.visible = false
