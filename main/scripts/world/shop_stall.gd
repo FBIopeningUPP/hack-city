@@ -38,6 +38,7 @@ func _on_interacted(by: Node3D) -> void:
 	if not owned:
 		if GameState.spend_money(purchase_price):
 			owned = true
+			GameState.mark_shop_owned(shop_name)
 			stock = max_stock
 			_sale_timer = sale_interval
 			if by is Player:
@@ -57,6 +58,10 @@ func _on_interacted(by: Node3D) -> void:
 			_sale_timer = sale_interval
 			if by is Player:
 				(by as Player).play_one_shot(&"pick-up")
+	
+	if GameState.is_shop_owned(shop_name):
+		owned = true
+	
 	_refresh_ui()
 
 func _refresh_ui() -> void:

@@ -1,0 +1,43 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/world/arcade_machine.gd" id="1"]
+[ext_resource type="PackedScene" path="res://assets/arcade/mini-arcade/Models/FBX format/arcade-machine.fbx" id="2"]
+[ext_resource type="Script" uid="uid://dkuo84ga4wdcy" path="res://scripts/interaction/interactable.gd" id="3"]
+[ext_resource type="Script" path="res://scripts/ui/world_label.gd" id="4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_body"]
+size = Vector3(0.6, 1.09, 0.81)
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_interact"]
+radius = 2.0
+
+[node name="ArcadeMachine" type="Node3D"]
+script = ExtResource("1")
+
+[node name="Body" type="StaticBody3D" parent="."]
+
+[node name="Model" parent="Body" instance=ExtResource("2")]
+transform = Transform3D(1.5, 0, 0, 0, 1.5, 0, 0, 0, 1.5, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Body"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.545, 0)
+shape = SubResource("BoxShape3D_body")
+
+[node name="InteractArea" type="Area3D" parent="."]
+script = ExtResource("3")
+prompt_text = "Play"
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="InteractArea"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.8, 0)
+shape = SubResource("SphereShape3D_interact")
+
+[node name="StatusLabel" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+script = ExtResource("4")
+pixel_size = 0.0009
+billboard = 1
+no_depth_test = true
+fixed_size = true
+text = "Arcade"
+outline_size = 8
+screen_height_px = 24.0

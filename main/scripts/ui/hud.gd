@@ -7,6 +7,9 @@ extends CanvasLayer
 @onready var interact_panel: PanelContainer = $InteractPanel
 @onready var interact_label: Label = $InteractPanel/MarginContainer/HBoxContainer/InteractLabel
 
+@export var day_night: DayNightCycle
+@onready var clock_label: Label = $ClockPanel/MarginContainer/ClockLabel
+
 var _current_interactable: Interactable = null
 
 func _ready() -> void:
@@ -22,6 +25,12 @@ func _ready() -> void:
 			interactor = player.get_node_or_null("Interactor") as Interactor
 	if interactor:
 		interactor.focus_changed.connect(_on_focused_changed)
+	
+	if not day_night:
+		day_night = get_parent().get_node_or_null("DayNightCycle") as DayNightCycle
+	if day_night:
+		day_night.time_updated.connect(_on_time_updated)
+		_on_time_updated(day_night.current_hour)
 
 func _process(_delta: float) -> void:
 	_update_prompt_visibility()
@@ -42,3 +51,12 @@ func _update_prompt_visibility() -> void:
 		interact_panel.visible = true
 	else:
 		interact_panel.visible = false
+
+func _on_time_updated(hour: float) -> void:
+	var h := int(hour) % 24
+	var m := int((hour - floor(hour)) * 60)
+	var suffix := "AM" if h < 12 else "PM"
+	var h12 := h % 12
+	if h12 == 0:
+		h12 = 12
+	clock_label.text = "%02d:%02d %s" % [h12, m, suffix]

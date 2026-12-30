@@ -118,5 +118,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 135)
 [node name="TrainSystem" parent="." instance=ExtResource("13")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -40)
 
-[node name="DayNightCycle" type="Node" parent="."]
+[node name="DayNightCycle" type="Node" parent="." node_paths=PackedStringArray("sun", "world_env")]
 script = ExtResource("14")
+sun = NodePath("../Sun")
+world_env = NodePath("../WorldEnvironment")
