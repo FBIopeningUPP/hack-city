@@ -69,6 +69,7 @@ func _end_race(won: bool) -> void:
 	
 	if won:
 		GameState.add_money(reward_money)
+		get_tree().call_group("hud", "show_toast", "FINISH! +$%d" % reward_money)
 		status_label.text = "%s\nFINISH! +$%d (%.1fs)" % [race_name, reward_money, _elapsed]
 	else:
 		status_label.text = "%s\nTIME UP!" % race_name

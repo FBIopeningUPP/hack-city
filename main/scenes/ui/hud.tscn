@@ -4,6 +4,9 @@
 [ext_resource type="Texture2D" uid="uid://dtfb6vr0eh70g" path="res://assets/ui/ui-pack/PNG/Green/Default/button_rectangle_depth_flat.png" id="2"]
 [ext_resource type="Texture2D" path="res://assets/ui/input-prompts/Keyboard & Mouse/Default/keyboard_e.png" id="3"]
 [ext_resource type="Texture2D" path="res://assets/ui/ui-pack/PNG/Grey/Default/button_rectangle_depth_flat.png" id="4"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui-pack/PNG/Blue/Default/button_rectangle_depth_flat.png" id="5"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui-pack/PNG/Red/Default/button_rectangle_depth_flat.png" id="6"]
+[ext_resource type="Texture2D" path="res://assets/ui/ui-pack/PNG/Yellow/Default/button_rectangle_depth_flat.png" id="7"]
 
 [sub_resource type="StyleBoxTexture" id="StyleBoxTexture_cash"]
 texture = ExtResource("2")
@@ -19,7 +22,28 @@ texture_margin_top = 10.0
 texture_margin_right = 10.0
 texture_margin_bottom = 14.0
 
-[node name="HUD" type="CanvasLayer" unique_id=1079861993]
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_clock"]
+texture = ExtResource("5")
+texture_margin_left = 10.0
+texture_margin_top = 10.0
+texture_margin_right = 10.0
+texture_margin_bottom = 14.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_speed"]
+texture = ExtResource("6")
+texture_margin_left = 10.0
+texture_margin_top = 10.0
+texture_margin_right = 10.0
+texture_margin_bottom = 14.0
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_toast"]
+texture = ExtResource("7")
+texture_margin_left = 10.0
+texture_margin_top = 10.0
+texture_margin_right = 10.0
+texture_margin_bottom = 14.0
+
+[node name="HUD" type="CanvasLayer" unique_id=1079861993 groups=["hud"]]
 script = ExtResource("1")
 
 [node name="CashPanel" type="PanelContainer" parent="." unique_id=470719684]
@@ -81,12 +105,16 @@ stretch_mode = 5
 
 [node name="InteractLabel" type="Label" parent="InteractPanel/MarginContainer/HBoxContainer"]
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.22, 0.1, 0.9)
+theme_override_constants/outline_size = 4
 size_flags_vertical = 4
 theme_override_colors/font_color = Color(0.18, 0.2, 0.24, 1)
 theme_override_font_sizes/font_size = 18
 text = "Interact"
 
 [node name="ClockPanel" type="PanelContainer" parent="."]
+theme_override_styles/panel = SubResource("StyleBoxTexture_clock")
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
@@ -105,11 +133,16 @@ theme_override_constants/margin_bottom = 6
 
 [node name="ClockLabel" type="Label" parent="ClockPanel/MarginContainer"]
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.22, 0.1, 0.9)
+theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 20
 text = "09:00 AM"
 horizontal_alignment = 1
 
 [node name="SpeedPanel" type="PanelContainer" parent="."]
+theme_override_styles/panel = SubResource("StyleBoxTexture_speed")
+theme_override_styles/panel = SubResource("StyleBoxTexture_cash")
 visible = false
 anchors_preset = 3
 anchor_left = 1.0
@@ -132,6 +165,37 @@ theme_override_constants/margin_bottom = 6
 
 [node name="SpeedLabel" type="Label" parent="SpeedPanel/MarginContainer"]
 layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.22, 0.1, 0.9)
+theme_override_constants/outline_size = 4
 theme_override_font_sizes/font_size = 22
 text = "0 km/h"
+horizontal_alignment = 1
+
+[node name="ToastPanel" type="PanelContainer" parent="."]
+visible = false
+theme_override_styles/panel = SubResource("StyleBoxTexture_toast")
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -90.0
+offset_top = 20.0
+offset_right = 90.0
+offset_bottom = 62.0
+grow_horizontal = 2
+
+[node name="MarginContainer" type="MarginContainer" parent="ToastPanel"]
+layout_mode = 2
+theme_override_constants/margin_left = 18
+theme_override_constants/margin_top = 6
+theme_override_constants/margin_right = 18
+theme_override_constants/margin_bottom = 6
+
+[node name="ToastLabel" type="Label" parent="ToastPanel/MarginContainer"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_outline_color = Color(0.08, 0.22, 0.1, 0.9)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+text = "+$100!"
 horizontal_alignment = 1

@@ -57,6 +57,7 @@ func _finish_spin() -> void:
 	
 	if roll > 0.85:
 		GameState.add_money(jackpot_win)
+		get_tree().call_group("hud", "show_toast", "JACKPOT! +$%d" % jackpot_win)
 		status_label.text = "%s\nJACKPOT! +$%d" % [machine_name, jackpot_win]
 	elif roll > 0.45:
 		GameState.add_money(small_win)

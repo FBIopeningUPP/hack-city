@@ -13,7 +13,8 @@
 [ext_resource type="PackedScene" path="res://scenes/world/districts/district_suburbs.tscn" id="11"]
 [ext_resource type="PackedScene" path="res://scenes/world/districts/district_waterfront.tscn" id="12"]
 [ext_resource type="PackedScene" path="res://scenes/world/train_system.tscn" id="13"]
-[ext_resource type="Script" path="res://scripts/world/day_night_cycle.gd" id="14"]
+[ext_resource type="Script" uid="uid://dfguacx3dljx4" path="res://scripts/world/day_night_cycle.gd" id="14"]
+[ext_resource type="PackedScene" path="res://scenes/ui/pause_menu.tscn" id="15"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_1"]
 sky_top_color = Color(0.423529, 0.65098, 0.909804, 1)
@@ -38,7 +39,6 @@ glow_bloom = 0.08
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_worldground"]
 albedo_color = Color(0.27, 0.33, 0.26, 1)
-roughness = 1.0
 
 [sub_resource type="BoxMesh" id="BoxMesh_worldground"]
 material = SubResource("StandardMaterial3D_worldground")
@@ -64,13 +64,13 @@ shadow_enabled = true
 shadow_blur = 1.5
 directional_shadow_max_distance = 80.0
 
-[node name="WorldGround" type="StaticBody3D" parent="."]
+[node name="WorldGround" type="StaticBody3D" parent="." unique_id=158431964]
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="WorldGround"]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="WorldGround" unique_id=2044510491]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.55, 0)
 mesh = SubResource("BoxMesh_worldground")
 
-[node name="CollisionShape3D" type="CollisionShape3D" parent="WorldGround"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="WorldGround" unique_id=503018888]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.55, 0)
 shape = SubResource("BoxShape3D_worldground")
 
@@ -81,19 +81,19 @@ view_distance = 420.0
 
 [node name="DistrictDowntown" parent="Districts" unique_id=1574720496 instance=ExtResource("2")]
 
-[node name="DistrictIndustrial" parent="Districts" instance=ExtResource("8")]
+[node name="DistrictIndustrial" parent="Districts" unique_id=1270921503 instance=ExtResource("8")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -220, 0, -140)
 
-[node name="DistrictTrainHub" parent="Districts" instance=ExtResource("9")]
+[node name="DistrictTrainHub" parent="Districts" unique_id=1005942959 instance=ExtResource("9")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -140)
 
-[node name="DistrictF1" parent="Districts" instance=ExtResource("10")]
+[node name="DistrictF1" parent="Districts" unique_id=531061498 instance=ExtResource("10")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 220, 0, -140)
 
-[node name="DistrictSuburbs" parent="Districts" instance=ExtResource("11")]
+[node name="DistrictSuburbs" parent="Districts" unique_id=24532745 instance=ExtResource("11")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -220, 0, 20)
 
-[node name="DistrictWaterfront" parent="Districts" instance=ExtResource("12")]
+[node name="DistrictWaterfront" parent="Districts" unique_id=2136737349 instance=ExtResource("12")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 220, 0, 20)
 
 [node name="Player" parent="." unique_id=1742036201 node_paths=PackedStringArray("camera") instance=ExtResource("3")]
@@ -115,10 +115,12 @@ far = 800.0
 [node name="RiverSystem" parent="." unique_id=2131013649 instance=ExtResource("7")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 135)
 
-[node name="TrainSystem" parent="." instance=ExtResource("13")]
+[node name="TrainSystem" parent="." unique_id=738020911 instance=ExtResource("13")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -40)
 
-[node name="DayNightCycle" type="Node" parent="." node_paths=PackedStringArray("sun", "world_env")]
+[node name="DayNightCycle" type="Node" parent="." unique_id=100518462 node_paths=PackedStringArray("sun", "world_env") groups=["day_night"]]
 script = ExtResource("14")
 sun = NodePath("../Sun")
 world_env = NodePath("../WorldEnvironment")
+
+[node name="PauseMenu" parent="." unique_id=922547903 instance=ExtResource("15")]

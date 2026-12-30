@@ -63,6 +63,7 @@ func _on_dropoff_entered(body: Node3D) -> void:
 	_active = false
 	dropoff_marker.visible = false
 	GameState.add_money(_current_fare)
+	get_tree().call_group("hud", "show_toast", "+$%d Cab Fare!" % _current_fare)
 	_refresh_label()
 
 func _refresh_label() -> void:

@@ -13,6 +13,10 @@ extends CanvasLayer
 @onready var speed_panel: PanelContainer = $SpeedPanel
 @onready var speed_label: Label = $SpeedPanel/MarginContainer/SpeedLabel
 
+@onready var toast_panel: PanelContainer = $ToastPanel
+@onready var toast_label: Label = $ToastPanel/MarginContainer/ToastLabel
+var _toast_timer: float = 0
+
 var _current_interactable: Interactable = null
 
 func _ready() -> void:
@@ -36,6 +40,7 @@ func _ready() -> void:
 		_on_time_updated(day_night.current_hour)
 	
 	speed_panel.visible = false
+	toast_panel.visible = false
 
 func _on_money_changed(new_amount: int) -> void:
 	cash_label.text = "$%d" % new_amount
@@ -63,7 +68,7 @@ func _on_time_updated(hour: float) -> void:
 		h12 = 12
 	clock_label.text = "%02d:%02d %s" % [h12, m, suffix]
 
-func _process(_delta: float) -> void:
+func _process(delta: float) -> void:
 	var cam := get_tree().get_first_node_in_group("iso_camera") as IsoCamera
 	if cam and cam.target is Car:
 		var car := cam.target as Car
@@ -72,3 +77,12 @@ func _process(_delta: float) -> void:
 		speed_panel.visible = true
 	else:
 		speed_panel.visible = false
+	if _toast_timer > 0:
+		_toast_timer -= delta
+		if _toast_timer <= 0:
+			toast_panel.visible = false
+
+func show_toast(message: String, duration: float = 2.2) -> void:
+	toast_label.text = message
+	toast_panel.visible = true
+	_toast_timer = duration
